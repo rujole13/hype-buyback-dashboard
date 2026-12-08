@@ -1,11 +1,11 @@
 {
   "_probe": {
-    "captured_at": "2026-12-07T18:09:47.703089+00:00",
+    "captured_at": "2026-12-08T17:32:11.050089+00:00",
     "url": "https://api.llama.fi/summary/fees/hyperliquid?dataType=dailyFees",
     "method": "GET",
     "request_body": null,
     "http_status": 200,
-    "elapsed_ms": 71
+    "elapsed_ms": 435
   },
   "payload": {
     "id": "parent#hyperliquid",
@@ -40,7 +40,7 @@
         "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/hyperliquid-hlp.ts",
         "methodology": {
           "UserFees": "Fees paid by users",
-          "Fees": "1% of perp and spot trading revenue (after builder code fees, maker rebates, HIP-3 deployer and unit revenue) share for HLP.",
+          "Fees": "1% of perp and spot trading revenue (after builder code fees, maker rebates, HIP-3 deployer, HIP-1 deployer and unit revenue) share for HLP.",
           "Revenue": "No revenue.",
           "ProtocolRevenue": "Fees going to treasury",
           "HoldersRevenue": "Fees going to governance token holders",
@@ -114,10 +114,10 @@
         "methodology": {
           "UserFees": "Swap fees paid by users",
           "Fees": "Include spot trading fees (builder code fees included), unit protocol fees, and HYPE burned in successful HIP-1 token-deployment auctions, excluding perps fees.",
-          "Revenue": "97% of spot trading fees before 30 Aug 2025 and 99% thereafter, after builder code fees and maker rebates, go to Assistance Fund for buying HYPE tokens, excluding unit protocol fees; HYPE paid in successful HIP-1 token-deployment auctions is burned.",
+          "Revenue": "97% of spot trading fees before 30 Aug 2025 and 99% thereafter, after builder code fees and maker rebates, go to Assistance Fund for buying HYPE tokens, excluding unit protocol fees and, from 1 Aug 2025, fees paid in HIP-1 tokens whose deployer takes a fee share; HYPE paid in successful HIP-1 token-deployment auctions is burned.",
           "ProtocolRevenue": "Protocol doesn't keep any fees.",
-          "HoldersRevenue": "97% of spot trading fees before 30 Aug 2025 and 99% thereafter, after builder code fees and maker rebates, go to Assistance Fund for buying HYPE tokens, excluding unit protocol fees; HYPE paid in successful HIP-1 token-deployment auctions is permanently burned.",
-          "SupplySideRevenue": "1% of spot fees after builder code fees and maker rebates go to HLP Vault suppliers (3% before 30 Aug 2025), plus fees for unit protocol, spot builder code fees and spot maker rebates."
+          "HoldersRevenue": "97% of spot trading fees before 30 Aug 2025 and 99% thereafter, after builder code fees and maker rebates, go to Assistance Fund for buying HYPE tokens, excluding unit protocol fees and, from 1 Aug 2025, fees paid in HIP-1 tokens whose deployer takes a fee share; HYPE paid in successful HIP-1 token-deployment auctions is permanently burned.",
+          "SupplySideRevenue": "1% of spot fees after builder code fees and maker rebates go to HLP Vault suppliers (3% before 30 Aug 2025), plus fees for unit protocol, spot builder code fees, spot maker rebates and, from 1 Aug 2025, the HIP-1 deployer's share of fees paid in its token."
         },
         "defaultChartView": null,
         "breakdownMethodology": {
@@ -128,17 +128,18 @@
             "Spot Deployment Auction Burns": "HYPE paid and permanently burned in successful HIP-1 token-deployment auctions."
           },
           "Revenue": {
-            "Spot Fees": "97% of spot trade fees before 30 Aug 2025 and 99% thereafter, after builder code fees and maker rebates, excluding perp fees and unit protocol fees.",
+            "Spot Fees": "97% of spot trade fees before 30 Aug 2025 and 99% thereafter, after builder code fees and maker rebates, excluding perp fees and unit protocol fees and, from 1 Aug 2025, fees paid in HIP-1 tokens whose deployer takes a fee share.",
             "Spot Deployment Auction Burns": "HIP-1 token-deployment auction payments permanently burned rather than retained or distributed."
           },
           "SupplySideRevenue": {
             "Unit Revenue": "Fees earned on Unit spot markets go to Unit, after builder code fees paid in Unit assets.",
-            "HLP": "1% of the spot fees after builder code fees and maker rebates go to HLP vault (used to be 3% before 30 Aug 2025)",
+            "HLP": "1% of the spot fees after builder code fees, maker rebates and, from 1 Aug 2025, HIP-1 deployer fees go to HLP vault (used to be 3% before 30 Aug 2025)",
             "Builder Code Distribution": "All builder code fees on spot trades are passed down to the platforms that routed them.",
-            "Maker Rebates": "Spot fees rebated and distributed back to makers, all paid by Hyperliquid, including rebates paid in Unit assets."
+            "Maker Rebates": "Spot fees rebated and distributed back to makers, all paid by Hyperliquid, including rebates paid in Unit assets.",
+            "HIP-1 Deployer Fees": "From 1 Aug 2025, spot fees paid in a HIP-1 token (eg XAUT0) go to the token deployer by its deployerTradingFeeShare, after builder code fees paid in that token."
           },
           "HoldersRevenue": {
-            "Token Buy Back": "97% of spot trade fees before 30 Aug 2025 and 99% thereafter, after builder code fees and maker rebates, excluding perp fees and unit protocol fees, for buying back HYPE tokens.",
+            "Token Buy Back": "97% of spot trade fees before 30 Aug 2025 and 99% thereafter, after builder code fees and maker rebates, excluding perp fees and unit protocol fees and, from 1 Aug 2025, fees paid in HIP-1 tokens whose deployer takes a fee share, for buying back HYPE tokens.",
             "Spot Deployment Auction Burns": "HYPE permanently removed from supply through successful HIP-1 token-deployment auctions."
           }
         },
@@ -199,13 +200,13 @@
     "unknownBreakdownMethodology": null,
     "slug": "hyperliquid",
     "protocolType": "protocol",
-    "total24h": 3495789,
-    "total48hto24h": 7281590,
-    "total7d": 42886006,
-    "total30d": 122334277,
-    "total1y": 924299695.6899999,
-    "annualized1y": 924299695.6899999,
-    "totalAllTime": 1861780663.6900005,
+    "total24h": 4660456,
+    "total48hto24h": 3495789,
+    "total7d": 43734544,
+    "total30d": 125756177,
+    "total1y": 926539150.6899999,
+    "annualized1y": 926539150.6899999,
+    "totalAllTime": 1866441119.6900005,
     "totalDataChart": [
       [
         1734912000,
@@ -607,11 +608,7 @@
         1743465600,
         1217164
       ],
-      "__truncated__ 514 items omitted",
-      [
-        1787961600,
-        1444309
-      ],
+      "__truncated__ 515 items omitted",
       [
         1788048000,
         2468779
@@ -1007,6 +1004,10 @@
       [
         1796515200,
         3495789
+      ],
+      [
+        1796601600,
+        4660456
       ]
     ],
     "totalDataChartBreakdown": [
@@ -1998,18 +1999,7 @@
           }
         }
       ],
-      "__truncated__ 514 items omitted",
-      [
-        1787961600,
-        {
-          "Hyperliquid L1": {
-            "Hyperliquid HLP": 7660,
-            "Hyperliquid Perps": 1375703,
-            "Hyperliquid Spot Orderbook": 60507,
-            "Hyperliquid Outcomes": 439
-          }
-        }
-      ],
+      "__truncated__ 515 items omitted",
       [
         1788048000,
         {
@@ -3098,29 +3088,40 @@
             "Hyperliquid Outcomes": 7849
           }
         }
+      ],
+      [
+        1796601600,
+        {
+          "Hyperliquid L1": {
+            "Hyperliquid HLP": 26753,
+            "Hyperliquid Perps": 4488312,
+            "Hyperliquid Spot Orderbook": 139582,
+            "Hyperliquid Outcomes": 5809
+          }
+        }
       ]
     ],
-    "change_1d": -51.99,
+    "change_1d": 33.32,
     "chainBreakdown": {
       "Hyperliquid L1": {
-        "total24h": 3495789,
-        "total48hto24h": 7281590,
-        "totalLastFullDay": 3495789,
-        "total7d": 42886006,
-        "total14dto7d": 23343633,
-        "total30d": 122334277,
-        "total60dto30d": 88159789,
-        "total1y": 924299695.6899999,
-        "total7DaysAgo": 3049065,
-        "total30DaysAgo": 2868883,
-        "totalAllTime": 1861780663.6900005,
-        "average1y": 2532327.93339726,
-        "monthlyAverage1y": 77084062.2926126,
-        "change_1d": -51.99,
-        "change_7d": 14.65,
-        "change_1m": 21.85,
-        "change_7dover7d": 83.72,
-        "change_30dover30d": 38.76
+        "total24h": 4660456,
+        "total48hto24h": 3495789,
+        "totalLastFullDay": 4660456,
+        "total7d": 43734544,
+        "total14dto7d": 22092225,
+        "total30d": 125756177,
+        "total60dto30d": 86277897,
+        "total1y": 926539150.6899999,
+        "total7DaysAgo": 3811918,
+        "total30DaysAgo": 1238556,
+        "totalAllTime": 1866441119.6900005,
+        "average1y": 2538463.426547945,
+        "monthlyAverage1y": 77270826.70411944,
+        "change_1d": 33.32,
+        "change_7d": 22.26,
+        "change_1m": 276.28,
+        "change_7dover7d": 97.96,
+        "change_30dover30d": 45.76
       }
     }
   }
