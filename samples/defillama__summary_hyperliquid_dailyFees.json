@@ -1,11 +1,11 @@
 {
   "_probe": {
-    "captured_at": "2026-12-08T17:32:11.050089+00:00",
+    "captured_at": "2026-12-09T19:50:50.753527+00:00",
     "url": "https://api.llama.fi/summary/fees/hyperliquid?dataType=dailyFees",
     "method": "GET",
     "request_body": null,
     "http_status": 200,
-    "elapsed_ms": 435
+    "elapsed_ms": 968
   },
   "payload": {
     "id": "parent#hyperliquid",
@@ -200,13 +200,13 @@
     "unknownBreakdownMethodology": null,
     "slug": "hyperliquid",
     "protocolType": "protocol",
-    "total24h": 4660456,
-    "total48hto24h": 3495789,
-    "total7d": 43734544,
-    "total30d": 125756177,
-    "total1y": 926539150.6899999,
-    "annualized1y": 926539150.6899999,
-    "totalAllTime": 1866441119.6900005,
+    "total24h": 2853649,
+    "total48hto24h": 4660456,
+    "total7d": 42654467,
+    "total30d": 126300433,
+    "total1y": 926876404.6899999,
+    "annualized1y": 926876404.6899999,
+    "totalAllTime": 1869294768.6900005,
     "totalDataChart": [
       [
         1734912000,
@@ -608,11 +608,7 @@
         1743465600,
         1217164
       ],
-      "__truncated__ 515 items omitted",
-      [
-        1788048000,
-        2468779
-      ],
+      "__truncated__ 516 items omitted",
       [
         1788134400,
         2978236
@@ -1008,6 +1004,10 @@
       [
         1796601600,
         4660456
+      ],
+      [
+        1796688000,
+        2853649
       ]
     ],
     "totalDataChartBreakdown": [
@@ -1999,18 +1999,7 @@
           }
         }
       ],
-      "__truncated__ 515 items omitted",
-      [
-        1788048000,
-        {
-          "Hyperliquid L1": {
-            "Hyperliquid HLP": 15564,
-            "Hyperliquid Perps": 2350078,
-            "Hyperliquid Spot Orderbook": 101715,
-            "Hyperliquid Outcomes": 1422
-          }
-        }
-      ],
+      "__truncated__ 516 items omitted",
       [
         1788134400,
         {
@@ -3099,29 +3088,40 @@
             "Hyperliquid Outcomes": 5809
           }
         }
+      ],
+      [
+        1796688000,
+        {
+          "Hyperliquid L1": {
+            "Hyperliquid HLP": 15739,
+            "Hyperliquid Perps": 2782978,
+            "Hyperliquid Spot Orderbook": 48103,
+            "Hyperliquid Outcomes": 6829
+          }
+        }
       ]
     ],
-    "change_1d": 33.32,
+    "change_1d": -38.77,
     "chainBreakdown": {
       "Hyperliquid L1": {
-        "total24h": 4660456,
-        "total48hto24h": 3495789,
-        "totalLastFullDay": 4660456,
-        "total7d": 43734544,
-        "total14dto7d": 22092225,
-        "total30d": 125756177,
-        "total60dto30d": 86277897,
-        "total1y": 926539150.6899999,
-        "total7DaysAgo": 3811918,
-        "total30DaysAgo": 1238556,
-        "totalAllTime": 1866441119.6900005,
-        "average1y": 2538463.426547945,
-        "monthlyAverage1y": 77270826.70411944,
-        "change_1d": 33.32,
-        "change_7d": 22.26,
-        "change_1m": 276.28,
-        "change_7dover7d": 97.96,
-        "change_30dover30d": 45.76
+        "total24h": 2853649,
+        "total48hto24h": 4660456,
+        "totalLastFullDay": 2853649,
+        "total7d": 42654467,
+        "total14dto7d": 22629052,
+        "total30d": 126300433,
+        "total60dto30d": 86453819,
+        "total1y": 926876404.6899999,
+        "total7DaysAgo": 3933726,
+        "total30DaysAgo": 2309393,
+        "totalAllTime": 1869294768.6900005,
+        "average1y": 2539387.410109589,
+        "monthlyAverage1y": 77298952.76373589,
+        "change_1d": -38.77,
+        "change_7d": -27.46,
+        "change_1m": 23.57,
+        "change_7dover7d": 88.49,
+        "change_30dover30d": 46.09
       }
     }
   }
