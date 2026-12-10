@@ -1,17 +1,17 @@
 {
   "_probe": {
-    "captured_at": "2026-12-09T19:50:48.115684+00:00",
+    "captured_at": "2026-12-10T21:48:46.347199+00:00",
     "url": "https://api.hyperliquid.xyz/info",
     "method": "POST",
     "request_body": {
       "type": "userFillsByTime",
       "user": "0xfefefefefefefefefefefefefefefefefefefefe",
-      "startTime": 1794253845519,
-      "endTime": 1796845845519,
+      "startTime": 1794347323402,
+      "endTime": 1796939323402,
       "aggregateByTime": true
     },
     "http_status": 200,
-    "elapsed_ms": 618
+    "elapsed_ms": 664
   },
   "payload": [
     {
