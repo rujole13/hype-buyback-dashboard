@@ -1,11 +1,11 @@
 {
   "_probe": {
-    "captured_at": "2026-12-10T21:48:48.258693+00:00",
+    "captured_at": "2026-12-11T22:44:38.300362+00:00",
     "url": "https://api.llama.fi/summary/fees/hyperliquid?dataType=dailyFees",
     "method": "GET",
     "request_body": null,
     "http_status": 200,
-    "elapsed_ms": 27
+    "elapsed_ms": 917
   },
   "payload": {
     "id": "parent#hyperliquid",
@@ -200,13 +200,13 @@
     "unknownBreakdownMethodology": null,
     "slug": "hyperliquid",
     "protocolType": "protocol",
-    "total24h": 4459709,
-    "total48hto24h": 2853649,
-    "total7d": 44326260,
-    "total30d": 131033772,
-    "total1y": 914666969.6899999,
-    "annualized1y": 914666969.6899999,
-    "totalAllTime": 1838764946.6900005,
+    "total24h": 3145779,
+    "total48hto24h": 4459709,
+    "total7d": 35307863,
+    "total30d": 130064658,
+    "total1y": 914023791.6899999,
+    "annualized1y": 914023791.6899999,
+    "totalAllTime": 1840830966.6900005,
     "totalDataChart": [
       [
         1734912000,
@@ -608,406 +608,406 @@
         1743465600,
         1266291
       ],
-      "__truncated__ 517 items omitted",
-      [
-        1788220800,
-        3213659
-      ],
+      "__truncated__ 518 items omitted",
       [
         1788307200,
-        2871764
+        2868630
       ],
       [
         1788393600,
-        4179958
+        4178365
       ],
       [
         1788480000,
-        3524211
+        3520593
       ],
       [
         1788566400,
-        1678299
+        1675369
       ],
       [
         1788652800,
-        2276974
+        2276574
       ],
       [
         1788739200,
-        2429508
+        2428869
       ],
       [
         1788825600,
-        2947094
+        2946063
       ],
       [
         1788912000,
-        3512066
+        3506178
       ],
       [
         1788998400,
-        3393179
+        3391668
       ],
       [
         1789084800,
-        4206636
+        4198866
       ],
       [
         1789171200,
-        1295794
+        1290372
       ],
       [
         1789257600,
-        1970695
+        1968357
       ],
       [
         1789344000,
-        3505298
+        3500458
       ],
       [
         1789430400,
-        4738388
+        4738150
       ],
       [
         1789516800,
-        3469523
+        3465346
       ],
       [
         1789603200,
-        3077183
+        3078492
       ],
       [
         1789689600,
-        4580351
+        4581462
       ],
       [
         1789776000,
-        2557410
+        2552160
       ],
       [
         1789862400,
-        2802091
+        2801004
       ],
       [
         1789948800,
-        5507085
+        5502070
       ],
       [
         1790035200,
-        3916602
+        3913375
       ],
       [
         1790121600,
-        4915134
+        4909407
       ],
       [
         1790208000,
-        4271103
+        4266124
       ],
       [
         1790294400,
-        3680845
+        3675026
       ],
       [
         1790380800,
-        1901928
+        1899142
       ],
       [
         1790467200,
-        2399120
+        2391501
       ],
       [
         1790553600,
-        4235822
+        4229947
       ],
       [
         1790640000,
-        3532763
+        3530007
       ],
       [
         1790726400,
-        3610478
+        3606370
       ],
       [
         1790812800,
-        3151430
+        3138960
       ],
       [
         1790899200,
-        4164386
+        4158127
       ],
       [
         1790985600,
-        1501670
+        1496946
       ],
       [
         1791072000,
-        1851495
+        1849647
       ],
       [
         1791158400,
-        3192057
+        3188850
       ],
       [
         1791244800,
-        2641053
+        2637351
       ],
       [
         1791331200,
-        3804881
+        3800476
       ],
       [
         1791417600,
-        4952805
+        4945822
       ],
       [
         1791504000,
-        2538369
+        2530815
       ],
       [
         1791590400,
-        1754259
+        1750193
       ],
       [
         1791676800,
-        2173555
+        2167940
       ],
       [
         1791763200,
-        3466288
+        3459935
       ],
       [
         1791849600,
-        3411658
+        3406575
       ],
       [
         1791936000,
-        3678091
+        3673598
       ],
       [
         1792022400,
-        4796477
+        4791758
       ],
       [
         1792108800,
-        3326814
+        3322448
       ],
       [
         1792195200,
-        1717098
+        1711756
       ],
       [
         1792281600,
-        2613648
+        2606731
       ],
       [
         1792368000,
-        2636794
+        2630720
       ],
       [
         1792454400,
-        3308341
+        3301673
       ],
       [
         1792540800,
-        3200072
+        3192389
       ],
       [
         1792627200,
-        3832325
+        3825803
       ],
       [
         1792713600,
-        2671472
+        2668432
       ],
       [
         1792800000,
-        2703866
+        2700739
       ],
       [
         1792886400,
-        1861491
+        1858816
       ],
       [
         1792972800,
-        2949048
+        2943282
       ],
       [
         1793059200,
-        2386996
+        2382978
       ],
       [
         1793145600,
-        3134628
+        3129842
       ],
       [
         1793232000,
-        6875825
+        6860710
       ],
       [
         1793318400,
-        5258496
+        5249791
       ],
       [
         1793404800,
-        1601490
+        1592836
       ],
       [
         1793491200,
-        1635794
+        1629331
       ],
       [
         1793577600,
-        3465246
+        3451536
       ],
       [
         1793664000,
-        2926385
+        2912693
       ],
       [
         1793750400,
-        5661882
+        5644893
       ],
       [
         1793836800,
-        5591082
+        5579955
       ],
       [
         1793923200,
-        3275233
+        3267789
       ],
       [
         1794009600,
-        1355631
+        1350893
       ],
       [
         1794096000,
-        2544945
+        2538857
       ],
       [
         1794182400,
-        3825217
+        3815856
       ],
       [
         1794268800,
-        4037732
+        4027622
       ],
       [
         1794355200,
-        3197807
+        3188719
       ],
       [
         1794441600,
-        3743715
+        3735530
       ],
       [
         1794528000,
-        4823751
+        4780313
       ],
       [
         1794614400,
-        5324667
+        5315282
       ],
       [
         1794700800,
-        4143870
+        4141286
       ],
       [
         1794787200,
-        3649556
+        3642066
       ],
       [
         1794873600,
-        3706140
+        3705957
       ],
       [
         1794960000,
-        3365517
+        3365507
       ],
       [
         1795046400,
-        4195517
+        4195824
       ],
       [
         1795132800,
-        5739084
+        5738988
       ],
       [
         1795219200,
-        4203505
+        4203521
       ],
       [
         1795305600,
-        2699458
+        2699719
       ],
       [
         1795392000,
-        5063326
+        5063133
       ],
       [
         1795478400,
-        3396899
+        3397098
       ],
       [
         1795564800,
-        4270144
+        4270054
       ],
       [
         1795651200,
-        2279497
+        2279305
       ],
       [
         1795737600,
-        3694959
+        3694067
       ],
       [
         1795824000,
-        1589743
+        1591153
       ],
       [
         1795910400,
-        3049065
+        3049025
       ],
       [
         1795996800,
-        3811918
+        3812124
       ],
       [
         1796083200,
-        3933726
+        3933785
       ],
       [
         1796169600,
-        2787916
+        2788110
       ],
       [
         1796256000,
-        12165992
+        12166229
       ],
       [
         1796342400,
-        9409075
+        9411947
       ],
       [
         1796428800,
-        7281590
+        7279802
       ],
       [
         1796515200,
-        3495789
+        3496130
       ],
       [
         1796601600,
-        4660456
+        4660952
       ],
       [
         1796688000,
-        2853649
+        2853544
       ],
       [
         1796774400,
         4459709
+      ],
+      [
+        1796860800,
+        3145779
       ]
     ],
     "totalDataChartBreakdown": [
@@ -1999,25 +1999,14 @@
           }
         }
       ],
-      "__truncated__ 517 items omitted",
-      [
-        1788220800,
-        {
-          "Hyperliquid L1": {
-            "Hyperliquid HLP": 20003,
-            "Hyperliquid Perps": 3098447,
-            "Hyperliquid Spot Orderbook": 91553,
-            "Hyperliquid Outcomes": 3656
-          }
-        }
-      ],
+      "__truncated__ 518 items omitted",
       [
         1788307200,
         {
           "Hyperliquid L1": {
             "Hyperliquid HLP": 17474,
             "Hyperliquid Perps": 2756061,
-            "Hyperliquid Spot Orderbook": 94092,
+            "Hyperliquid Spot Orderbook": 90958,
             "Hyperliquid Outcomes": 4137
           }
         }
@@ -2028,7 +2017,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 26821,
             "Hyperliquid Perps": 3993761,
-            "Hyperliquid Spot Orderbook": 156546,
+            "Hyperliquid Spot Orderbook": 154953,
             "Hyperliquid Outcomes": 2830
           }
         }
@@ -2039,7 +2028,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 22982,
             "Hyperliquid Perps": 3375264,
-            "Hyperliquid Spot Orderbook": 123825,
+            "Hyperliquid Spot Orderbook": 120207,
             "Hyperliquid Outcomes": 2140
           }
         }
@@ -2050,7 +2039,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 8321,
             "Hyperliquid Perps": 1573337,
-            "Hyperliquid Spot Orderbook": 95394,
+            "Hyperliquid Spot Orderbook": 92464,
             "Hyperliquid Outcomes": 1247
           }
         }
@@ -2061,7 +2050,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 13210,
             "Hyperliquid Perps": 2169644,
-            "Hyperliquid Spot Orderbook": 92635,
+            "Hyperliquid Spot Orderbook": 92235,
             "Hyperliquid Outcomes": 1485
           }
         }
@@ -2072,7 +2061,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 14342,
             "Hyperliquid Perps": 2334541,
-            "Hyperliquid Spot Orderbook": 79566,
+            "Hyperliquid Spot Orderbook": 78927,
             "Hyperliquid Outcomes": 1059
           }
         }
@@ -2083,7 +2072,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 18188,
             "Hyperliquid Perps": 2839147,
-            "Hyperliquid Spot Orderbook": 88104,
+            "Hyperliquid Spot Orderbook": 87073,
             "Hyperliquid Outcomes": 1655
           }
         }
@@ -2094,7 +2083,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 18380,
             "Hyperliquid Perps": 3398450,
-            "Hyperliquid Spot Orderbook": 93549,
+            "Hyperliquid Spot Orderbook": 87661,
             "Hyperliquid Outcomes": 1687
           }
         }
@@ -2105,7 +2094,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 20590,
             "Hyperliquid Perps": 3232214,
-            "Hyperliquid Spot Orderbook": 138485,
+            "Hyperliquid Spot Orderbook": 136974,
             "Hyperliquid Outcomes": 1890
           }
         }
@@ -2116,7 +2105,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 11405,
             "Hyperliquid Perps": 4052438,
-            "Hyperliquid Spot Orderbook": 141333,
+            "Hyperliquid Spot Orderbook": 133563,
             "Hyperliquid Outcomes": 1460
           }
         }
@@ -2127,7 +2116,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 5900,
             "Hyperliquid Perps": 1222266,
-            "Hyperliquid Spot Orderbook": 66060,
+            "Hyperliquid Spot Orderbook": 60638,
             "Hyperliquid Outcomes": 1568
           }
         }
@@ -2138,7 +2127,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 10776,
             "Hyperliquid Perps": 1904581,
-            "Hyperliquid Spot Orderbook": 54048,
+            "Hyperliquid Spot Orderbook": 51710,
             "Hyperliquid Outcomes": 1290
           }
         }
@@ -2149,7 +2138,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 22153,
             "Hyperliquid Perps": 3376421,
-            "Hyperliquid Spot Orderbook": 105084,
+            "Hyperliquid Spot Orderbook": 100244,
             "Hyperliquid Outcomes": 1640
           }
         }
@@ -2160,7 +2149,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 24286,
             "Hyperliquid Perps": 4612585,
-            "Hyperliquid Spot Orderbook": 99327,
+            "Hyperliquid Spot Orderbook": 99089,
             "Hyperliquid Outcomes": 2190
           }
         }
@@ -2171,7 +2160,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 22328,
             "Hyperliquid Perps": 3325543,
-            "Hyperliquid Spot Orderbook": 118183,
+            "Hyperliquid Spot Orderbook": 114006,
             "Hyperliquid Outcomes": 3469
           }
         }
@@ -2182,7 +2171,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 19613,
             "Hyperliquid Perps": 2913953,
-            "Hyperliquid Spot Orderbook": 142248,
+            "Hyperliquid Spot Orderbook": 143557,
             "Hyperliquid Outcomes": 1369
           }
         }
@@ -2193,7 +2182,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 31024,
             "Hyperliquid Perps": 4310817,
-            "Hyperliquid Spot Orderbook": 236994,
+            "Hyperliquid Spot Orderbook": 238105,
             "Hyperliquid Outcomes": 1516
           }
         }
@@ -2204,7 +2193,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 14756,
             "Hyperliquid Perps": 2395462,
-            "Hyperliquid Spot Orderbook": 145921,
+            "Hyperliquid Spot Orderbook": 140671,
             "Hyperliquid Outcomes": 1271
           }
         }
@@ -2215,7 +2204,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 17698,
             "Hyperliquid Perps": 2689023,
-            "Hyperliquid Spot Orderbook": 93479,
+            "Hyperliquid Spot Orderbook": 92392,
             "Hyperliquid Outcomes": 1891
           }
         }
@@ -2226,7 +2215,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 37006,
             "Hyperliquid Perps": 5251799,
-            "Hyperliquid Spot Orderbook": 216458,
+            "Hyperliquid Spot Orderbook": 211443,
             "Hyperliquid Outcomes": 1822
           }
         }
@@ -2237,7 +2226,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 23495,
             "Hyperliquid Perps": 3720735,
-            "Hyperliquid Spot Orderbook": 170917,
+            "Hyperliquid Spot Orderbook": 167690,
             "Hyperliquid Outcomes": 1455
           }
         }
@@ -2248,7 +2237,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 21387,
             "Hyperliquid Perps": 4773328,
-            "Hyperliquid Spot Orderbook": 118676,
+            "Hyperliquid Spot Orderbook": 112949,
             "Hyperliquid Outcomes": 1743
           }
         }
@@ -2259,7 +2248,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 28303,
             "Hyperliquid Perps": 4119829,
-            "Hyperliquid Spot Orderbook": 120683,
+            "Hyperliquid Spot Orderbook": 115704,
             "Hyperliquid Outcomes": 2288
           }
         }
@@ -2270,7 +2259,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 18801,
             "Hyperliquid Perps": 3563945,
-            "Hyperliquid Spot Orderbook": 96064,
+            "Hyperliquid Spot Orderbook": 90245,
             "Hyperliquid Outcomes": 2035
           }
         }
@@ -2281,7 +2270,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 9094,
             "Hyperliquid Perps": 1846974,
-            "Hyperliquid Spot Orderbook": 44158,
+            "Hyperliquid Spot Orderbook": 41372,
             "Hyperliquid Outcomes": 1702
           }
         }
@@ -2292,7 +2281,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 13514,
             "Hyperliquid Perps": 2306227,
-            "Hyperliquid Spot Orderbook": 76528,
+            "Hyperliquid Spot Orderbook": 68909,
             "Hyperliquid Outcomes": 2851
           }
         }
@@ -2303,7 +2292,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 19422,
             "Hyperliquid Perps": 4055622,
-            "Hyperliquid Spot Orderbook": 158562,
+            "Hyperliquid Spot Orderbook": 152687,
             "Hyperliquid Outcomes": 2216
           }
         }
@@ -2314,7 +2303,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 18428,
             "Hyperliquid Perps": 3398439,
-            "Hyperliquid Spot Orderbook": 114023,
+            "Hyperliquid Spot Orderbook": 111267,
             "Hyperliquid Outcomes": 1873
           }
         }
@@ -2325,7 +2314,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 12654,
             "Hyperliquid Perps": 3488433,
-            "Hyperliquid Spot Orderbook": 107868,
+            "Hyperliquid Spot Orderbook": 103760,
             "Hyperliquid Outcomes": 1523
           }
         }
@@ -2336,7 +2325,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 14573,
             "Hyperliquid Perps": 3021756,
-            "Hyperliquid Spot Orderbook": 112986,
+            "Hyperliquid Spot Orderbook": 100516,
             "Hyperliquid Outcomes": 2115
           }
         }
@@ -2347,7 +2336,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 27665,
             "Hyperliquid Perps": 4029994,
-            "Hyperliquid Spot Orderbook": 105785,
+            "Hyperliquid Spot Orderbook": 99526,
             "Hyperliquid Outcomes": 942
           }
         }
@@ -2358,7 +2347,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 6765,
             "Hyperliquid Perps": 1445740,
-            "Hyperliquid Spot Orderbook": 48312,
+            "Hyperliquid Spot Orderbook": 43588,
             "Hyperliquid Outcomes": 853
           }
         }
@@ -2369,7 +2358,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 9649,
             "Hyperliquid Perps": 1784050,
-            "Hyperliquid Spot Orderbook": 56466,
+            "Hyperliquid Spot Orderbook": 54618,
             "Hyperliquid Outcomes": 1330
           }
         }
@@ -2380,7 +2369,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 19363,
             "Hyperliquid Perps": 3096705,
-            "Hyperliquid Spot Orderbook": 74629,
+            "Hyperliquid Spot Orderbook": 71422,
             "Hyperliquid Outcomes": 1360
           }
         }
@@ -2391,7 +2380,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 13882,
             "Hyperliquid Perps": 2549594,
-            "Hyperliquid Spot Orderbook": 76447,
+            "Hyperliquid Spot Orderbook": 72745,
             "Hyperliquid Outcomes": 1130
           }
         }
@@ -2402,7 +2391,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 22496,
             "Hyperliquid Perps": 3682977,
-            "Hyperliquid Spot Orderbook": 98699,
+            "Hyperliquid Spot Orderbook": 94294,
             "Hyperliquid Outcomes": 709
           }
         }
@@ -2413,7 +2402,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 19333,
             "Hyperliquid Perps": 4789018,
-            "Hyperliquid Spot Orderbook": 143876,
+            "Hyperliquid Spot Orderbook": 136893,
             "Hyperliquid Outcomes": 578
           }
         }
@@ -2424,7 +2413,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 11933,
             "Hyperliquid Perps": 2443106,
-            "Hyperliquid Spot Orderbook": 82472,
+            "Hyperliquid Spot Orderbook": 74918,
             "Hyperliquid Outcomes": 858
           }
         }
@@ -2435,7 +2424,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 8613,
             "Hyperliquid Perps": 1693758,
-            "Hyperliquid Spot Orderbook": 47450,
+            "Hyperliquid Spot Orderbook": 43384,
             "Hyperliquid Outcomes": 4438
           }
         }
@@ -2446,7 +2435,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 11739,
             "Hyperliquid Perps": 2080908,
-            "Hyperliquid Spot Orderbook": 75727,
+            "Hyperliquid Spot Orderbook": 70112,
             "Hyperliquid Outcomes": 5181
           }
         }
@@ -2457,7 +2446,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 18053,
             "Hyperliquid Perps": 3299131,
-            "Hyperliquid Spot Orderbook": 145393,
+            "Hyperliquid Spot Orderbook": 139040,
             "Hyperliquid Outcomes": 3711
           }
         }
@@ -2468,7 +2457,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 16649,
             "Hyperliquid Perps": 3284838,
-            "Hyperliquid Spot Orderbook": 106853,
+            "Hyperliquid Spot Orderbook": 101770,
             "Hyperliquid Outcomes": 3318
           }
         }
@@ -2479,7 +2468,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 20896,
             "Hyperliquid Perps": 3524052,
-            "Hyperliquid Spot Orderbook": 130542,
+            "Hyperliquid Spot Orderbook": 126049,
             "Hyperliquid Outcomes": 2601
           }
         }
@@ -2490,7 +2479,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 29670,
             "Hyperliquid Perps": 4627863,
-            "Hyperliquid Spot Orderbook": 136633,
+            "Hyperliquid Spot Orderbook": 131914,
             "Hyperliquid Outcomes": 2311
           }
         }
@@ -2501,7 +2490,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 18703,
             "Hyperliquid Perps": 3199553,
-            "Hyperliquid Spot Orderbook": 106072,
+            "Hyperliquid Spot Orderbook": 101706,
             "Hyperliquid Outcomes": 2486
           }
         }
@@ -2512,7 +2501,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 7851,
             "Hyperliquid Perps": 1658065,
-            "Hyperliquid Spot Orderbook": 47827,
+            "Hyperliquid Spot Orderbook": 42485,
             "Hyperliquid Outcomes": 3355
           }
         }
@@ -2523,7 +2512,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 14168,
             "Hyperliquid Perps": 2420130,
-            "Hyperliquid Spot Orderbook": 175747,
+            "Hyperliquid Spot Orderbook": 168830,
             "Hyperliquid Outcomes": 3603
           }
         }
@@ -2534,7 +2523,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 14061,
             "Hyperliquid Perps": 2551397,
-            "Hyperliquid Spot Orderbook": 68368,
+            "Hyperliquid Spot Orderbook": 62294,
             "Hyperliquid Outcomes": 2968
           }
         }
@@ -2545,7 +2534,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 18394,
             "Hyperliquid Perps": 3156993,
-            "Hyperliquid Spot Orderbook": 128861,
+            "Hyperliquid Spot Orderbook": 122193,
             "Hyperliquid Outcomes": 4093
           }
         }
@@ -2556,7 +2545,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 17430,
             "Hyperliquid Perps": 3060823,
-            "Hyperliquid Spot Orderbook": 118032,
+            "Hyperliquid Spot Orderbook": 110349,
             "Hyperliquid Outcomes": 3787
           }
         }
@@ -2567,7 +2556,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 22353,
             "Hyperliquid Perps": 3682207,
-            "Hyperliquid Spot Orderbook": 124312,
+            "Hyperliquid Spot Orderbook": 117790,
             "Hyperliquid Outcomes": 3453
           }
         }
@@ -2578,7 +2567,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 14446,
             "Hyperliquid Perps": 2588050,
-            "Hyperliquid Spot Orderbook": 65212,
+            "Hyperliquid Spot Orderbook": 62172,
             "Hyperliquid Outcomes": 3764
           }
         }
@@ -2589,7 +2578,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 15115,
             "Hyperliquid Perps": 2616431,
-            "Hyperliquid Spot Orderbook": 67948,
+            "Hyperliquid Spot Orderbook": 64821,
             "Hyperliquid Outcomes": 4372
           }
         }
@@ -2600,7 +2589,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 9030,
             "Hyperliquid Perps": 1819728,
-            "Hyperliquid Spot Orderbook": 29434,
+            "Hyperliquid Spot Orderbook": 26759,
             "Hyperliquid Outcomes": 3299
           }
         }
@@ -2611,7 +2600,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 16014,
             "Hyperliquid Perps": 2860150,
-            "Hyperliquid Spot Orderbook": 68868,
+            "Hyperliquid Spot Orderbook": 63102,
             "Hyperliquid Outcomes": 4016
           }
         }
@@ -2622,7 +2611,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 11426,
             "Hyperliquid Perps": 2315282,
-            "Hyperliquid Spot Orderbook": 56162,
+            "Hyperliquid Spot Orderbook": 52144,
             "Hyperliquid Outcomes": 4126
           }
         }
@@ -2633,7 +2622,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 14871,
             "Hyperliquid Perps": 3012490,
-            "Hyperliquid Spot Orderbook": 102803,
+            "Hyperliquid Spot Orderbook": 98017,
             "Hyperliquid Outcomes": 4464
           }
         }
@@ -2644,7 +2633,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 43847,
             "Hyperliquid Perps": 6549881,
-            "Hyperliquid Spot Orderbook": 276516,
+            "Hyperliquid Spot Orderbook": 261401,
             "Hyperliquid Outcomes": 5581
           }
         }
@@ -2655,7 +2644,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 32425,
             "Hyperliquid Perps": 5047731,
-            "Hyperliquid Spot Orderbook": 171784,
+            "Hyperliquid Spot Orderbook": 163079,
             "Hyperliquid Outcomes": 6556
           }
         }
@@ -2666,7 +2655,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 7252,
             "Hyperliquid Perps": 1517190,
-            "Hyperliquid Spot Orderbook": 69948,
+            "Hyperliquid Spot Orderbook": 61294,
             "Hyperliquid Outcomes": 7100
           }
         }
@@ -2677,7 +2666,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 7248,
             "Hyperliquid Perps": 1575414,
-            "Hyperliquid Spot Orderbook": 45113,
+            "Hyperliquid Spot Orderbook": 38650,
             "Hyperliquid Outcomes": 8019
           }
         }
@@ -2688,7 +2677,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 18940,
             "Hyperliquid Perps": 3332309,
-            "Hyperliquid Spot Orderbook": 107470,
+            "Hyperliquid Spot Orderbook": 93760,
             "Hyperliquid Outcomes": 6527
           }
         }
@@ -2699,7 +2688,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 15668,
             "Hyperliquid Perps": 2809390,
-            "Hyperliquid Spot Orderbook": 94691,
+            "Hyperliquid Spot Orderbook": 80999,
             "Hyperliquid Outcomes": 6636
           }
         }
@@ -2710,7 +2699,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 31873,
             "Hyperliquid Perps": 5482848,
-            "Hyperliquid Spot Orderbook": 140978,
+            "Hyperliquid Spot Orderbook": 123989,
             "Hyperliquid Outcomes": 6183
           }
         }
@@ -2721,7 +2710,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 22159,
             "Hyperliquid Perps": 5417616,
-            "Hyperliquid Spot Orderbook": 144729,
+            "Hyperliquid Spot Orderbook": 133602,
             "Hyperliquid Outcomes": 6578
           }
         }
@@ -2732,7 +2721,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 16231,
             "Hyperliquid Perps": 3163795,
-            "Hyperliquid Spot Orderbook": 89150,
+            "Hyperliquid Spot Orderbook": 81706,
             "Hyperliquid Outcomes": 6057
           }
         }
@@ -2743,7 +2732,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 5028,
             "Hyperliquid Perps": 1253210,
-            "Hyperliquid Spot Orderbook": 90504,
+            "Hyperliquid Spot Orderbook": 85766,
             "Hyperliquid Outcomes": 6889
           }
         }
@@ -2754,7 +2743,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 13329,
             "Hyperliquid Perps": 2407251,
-            "Hyperliquid Spot Orderbook": 115706,
+            "Hyperliquid Spot Orderbook": 109618,
             "Hyperliquid Outcomes": 8659
           }
         }
@@ -2765,7 +2754,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 20210,
             "Hyperliquid Perps": 3693027,
-            "Hyperliquid Spot Orderbook": 103634,
+            "Hyperliquid Spot Orderbook": 94273,
             "Hyperliquid Outcomes": 8346
           }
         }
@@ -2776,7 +2765,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 19907,
             "Hyperliquid Perps": 3860396,
-            "Hyperliquid Spot Orderbook": 151509,
+            "Hyperliquid Spot Orderbook": 141399,
             "Hyperliquid Outcomes": 5920
           }
         }
@@ -2787,7 +2776,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 16593,
             "Hyperliquid Perps": 3054337,
-            "Hyperliquid Spot Orderbook": 119953,
+            "Hyperliquid Spot Orderbook": 110865,
             "Hyperliquid Outcomes": 6924
           }
         }
@@ -2798,7 +2787,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 15416,
             "Hyperliquid Perps": 3637697,
-            "Hyperliquid Spot Orderbook": 82405,
+            "Hyperliquid Spot Orderbook": 74220,
             "Hyperliquid Outcomes": 8197
           }
         }
@@ -2809,7 +2798,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 28157,
             "Hyperliquid Perps": 4623761,
-            "Hyperliquid Spot Orderbook": 163740,
+            "Hyperliquid Spot Orderbook": 120302,
             "Hyperliquid Outcomes": 8093
           }
         }
@@ -2820,7 +2809,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 34428,
             "Hyperliquid Perps": 5041951,
-            "Hyperliquid Spot Orderbook": 234367,
+            "Hyperliquid Spot Orderbook": 224982,
             "Hyperliquid Outcomes": 13921
           }
         }
@@ -2831,7 +2820,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 25465,
             "Hyperliquid Perps": 3957887,
-            "Hyperliquid Spot Orderbook": 152185,
+            "Hyperliquid Spot Orderbook": 149601,
             "Hyperliquid Outcomes": 8333
           }
         }
@@ -2842,7 +2831,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 21416,
             "Hyperliquid Perps": 3494651,
-            "Hyperliquid Spot Orderbook": 127651,
+            "Hyperliquid Spot Orderbook": 120161,
             "Hyperliquid Outcomes": 5838
           }
         }
@@ -2853,7 +2842,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 20620,
             "Hyperliquid Perps": 3608795,
-            "Hyperliquid Spot Orderbook": 68012,
+            "Hyperliquid Spot Orderbook": 67829,
             "Hyperliquid Outcomes": 8713
           }
         }
@@ -2864,7 +2853,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 18959,
             "Hyperliquid Perps": 3244534,
-            "Hyperliquid Spot Orderbook": 95680,
+            "Hyperliquid Spot Orderbook": 95670,
             "Hyperliquid Outcomes": 6344
           }
         }
@@ -2875,7 +2864,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 23844,
             "Hyperliquid Perps": 4059528,
-            "Hyperliquid Spot Orderbook": 105040,
+            "Hyperliquid Spot Orderbook": 105347,
             "Hyperliquid Outcomes": 7105
           }
         }
@@ -2886,7 +2875,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 35083,
             "Hyperliquid Perps": 5495188,
-            "Hyperliquid Spot Orderbook": 200827,
+            "Hyperliquid Spot Orderbook": 200731,
             "Hyperliquid Outcomes": 7986
           }
         }
@@ -2897,7 +2886,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 25245,
             "Hyperliquid Perps": 4022369,
-            "Hyperliquid Spot Orderbook": 148694,
+            "Hyperliquid Spot Orderbook": 148710,
             "Hyperliquid Outcomes": 7197
           }
         }
@@ -2908,7 +2897,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 15343,
             "Hyperliquid Perps": 2592430,
-            "Hyperliquid Spot Orderbook": 84097,
+            "Hyperliquid Spot Orderbook": 84358,
             "Hyperliquid Outcomes": 7588
           }
         }
@@ -2919,7 +2908,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 27572,
             "Hyperliquid Perps": 4918222,
-            "Hyperliquid Spot Orderbook": 111619,
+            "Hyperliquid Spot Orderbook": 111426,
             "Hyperliquid Outcomes": 5913
           }
         }
@@ -2930,7 +2919,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 18668,
             "Hyperliquid Perps": 3305627,
-            "Hyperliquid Spot Orderbook": 65920,
+            "Hyperliquid Spot Orderbook": 66119,
             "Hyperliquid Outcomes": 6684
           }
         }
@@ -2941,7 +2930,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 23939,
             "Hyperliquid Perps": 4125543,
-            "Hyperliquid Spot Orderbook": 111349,
+            "Hyperliquid Spot Orderbook": 111259,
             "Hyperliquid Outcomes": 9313
           }
         }
@@ -2952,7 +2941,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 12715,
             "Hyperliquid Perps": 2206783,
-            "Hyperliquid Spot Orderbook": 50069,
+            "Hyperliquid Spot Orderbook": 49877,
             "Hyperliquid Outcomes": 9930
           }
         }
@@ -2963,7 +2952,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 20256,
             "Hyperliquid Perps": 3557692,
-            "Hyperliquid Spot Orderbook": 107744,
+            "Hyperliquid Spot Orderbook": 106852,
             "Hyperliquid Outcomes": 9267
           }
         }
@@ -2974,7 +2963,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 7566,
             "Hyperliquid Perps": 1478176,
-            "Hyperliquid Spot Orderbook": 93623,
+            "Hyperliquid Spot Orderbook": 95033,
             "Hyperliquid Outcomes": 10378
           }
         }
@@ -2985,7 +2974,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 17658,
             "Hyperliquid Perps": 2980927,
-            "Hyperliquid Spot Orderbook": 41202,
+            "Hyperliquid Spot Orderbook": 41162,
             "Hyperliquid Outcomes": 9278
           }
         }
@@ -2996,7 +2985,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 22004,
             "Hyperliquid Perps": 3713416,
-            "Hyperliquid Spot Orderbook": 69807,
+            "Hyperliquid Spot Orderbook": 70013,
             "Hyperliquid Outcomes": 6691
           }
         }
@@ -3007,7 +2996,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 22995,
             "Hyperliquid Perps": 3826223,
-            "Hyperliquid Spot Orderbook": 76123,
+            "Hyperliquid Spot Orderbook": 76182,
             "Hyperliquid Outcomes": 8385
           }
         }
@@ -3018,7 +3007,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 14646,
             "Hyperliquid Perps": 2684106,
-            "Hyperliquid Spot Orderbook": 80585,
+            "Hyperliquid Spot Orderbook": 80779,
             "Hyperliquid Outcomes": 8579
           }
         }
@@ -3029,7 +3018,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 81949,
             "Hyperliquid Perps": 11691300,
-            "Hyperliquid Spot Orderbook": 385490,
+            "Hyperliquid Spot Orderbook": 385727,
             "Hyperliquid Outcomes": 7253
           }
         }
@@ -3040,7 +3029,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 59667,
             "Hyperliquid Perps": 9050447,
-            "Hyperliquid Spot Orderbook": 292454,
+            "Hyperliquid Spot Orderbook": 295326,
             "Hyperliquid Outcomes": 6507
           }
         }
@@ -3051,7 +3040,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 46416,
             "Hyperliquid Perps": 6936241,
-            "Hyperliquid Spot Orderbook": 291858,
+            "Hyperliquid Spot Orderbook": 290070,
             "Hyperliquid Outcomes": 7075
           }
         }
@@ -3062,7 +3051,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 20752,
             "Hyperliquid Perps": 3310827,
-            "Hyperliquid Spot Orderbook": 156361,
+            "Hyperliquid Spot Orderbook": 156702,
             "Hyperliquid Outcomes": 7849
           }
         }
@@ -3073,7 +3062,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 26753,
             "Hyperliquid Perps": 4488312,
-            "Hyperliquid Spot Orderbook": 139582,
+            "Hyperliquid Spot Orderbook": 140078,
             "Hyperliquid Outcomes": 5809
           }
         }
@@ -3084,7 +3073,7 @@
           "Hyperliquid L1": {
             "Hyperliquid HLP": 15739,
             "Hyperliquid Perps": 2782978,
-            "Hyperliquid Spot Orderbook": 48103,
+            "Hyperliquid Spot Orderbook": 47998,
             "Hyperliquid Outcomes": 6829
           }
         }
@@ -3099,29 +3088,40 @@
             "Hyperliquid Outcomes": 6699
           }
         }
+      ],
+      [
+        1796860800,
+        {
+          "Hyperliquid L1": {
+            "Hyperliquid HLP": 17335,
+            "Hyperliquid Perps": 3056872,
+            "Hyperliquid Spot Orderbook": 63587,
+            "Hyperliquid Outcomes": 7985
+          }
+        }
       ]
     ],
-    "change_1d": 56.28,
+    "change_1d": -29.46,
     "chainBreakdown": {
       "Hyperliquid L1": {
-        "total24h": 4459709,
-        "total48hto24h": 2853649,
-        "totalLastFullDay": 4459709,
-        "total7d": 44326260,
-        "total14dto7d": 21146824,
-        "total30d": 131033772,
-        "total60dto30d": 97885888,
-        "total1y": 914666969.6899999,
-        "total7DaysAgo": 2787916,
-        "total30DaysAgo": 3825217,
-        "totalAllTime": 1838764946.6900005,
-        "average1y": 2505936.903260274,
-        "monthlyAverage1y": 76280719.33524273,
-        "change_1d": 56.28,
-        "change_7d": 59.97,
-        "change_1m": 16.59,
-        "change_7dover7d": 109.61,
-        "change_30dover30d": 33.86
+        "total24h": 3145779,
+        "total48hto24h": 4459709,
+        "totalLastFullDay": 3145779,
+        "total7d": 35307863,
+        "total14dto7d": 31034493,
+        "total30d": 130064658,
+        "total60dto30d": 99530237,
+        "total1y": 914023791.6899999,
+        "total7DaysAgo": 12166229,
+        "total30DaysAgo": 4027622,
+        "totalAllTime": 1840830966.6900005,
+        "average1y": 2504174.7717534243,
+        "monthlyAverage1y": 76227080.05217424,
+        "change_1d": -29.46,
+        "change_7d": -74.14,
+        "change_1m": -21.89,
+        "change_7dover7d": 13.77,
+        "change_30dover30d": 30.68
       }
     }
   }
