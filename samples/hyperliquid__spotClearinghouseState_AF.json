@@ -1,6 +1,6 @@
 {
   "_probe": {
-    "captured_at": "2026-12-23T12:58:26.960269+00:00",
+    "captured_at": "2026-12-24T13:04:34.211893+00:00",
     "url": "https://api.hyperliquid.xyz/info",
     "method": "POST",
     "request_body": {
@@ -8,15 +8,15 @@
       "user": "0xfefefefefefefefefefefefefefefefefefefefe"
     },
     "http_status": 200,
-    "elapsed_ms": 140
+    "elapsed_ms": 276
   },
   "payload": {
     "balances": [
       {
         "coin": "USDC",
         "token": 0,
-        "total": "5340.80008059",
-        "hold": "0.0",
+        "total": "20464.5041136",
+        "hold": "9999.76233",
         "entryNtl": "0.0"
       },
       {
@@ -78,9 +78,9 @@
       {
         "coin": "BRIDGE",
         "token": 73,
-        "total": "3693760.7307394999",
+        "total": "3721425.6474206001",
         "hold": "0.0",
-        "entryNtl": "304176.01802667"
+        "entryNtl": "307187.77990172"
       },
       {
         "coin": "NEIRO",
@@ -134,9 +134,9 @@
       {
         "coin": "KNTQ",
         "token": 124,
-        "total": "7435162.1731727701",
+        "total": "7470158.4985866901",
         "hold": "0.0",
-        "entryNtl": "1621624.53870029"
+        "entryNtl": "1628400.44671254"
       },
       {
         "coin": "PIP",
@@ -155,9 +155,9 @@
       {
         "coin": "HYPE",
         "token": 150,
-        "total": "50504501.8247392327",
+        "total": "50523522.744739227",
         "hold": "0.0",
-        "entryNtl": "1539016712.8736293316"
+        "entryNtl": "1540308871.9744195938"
       },
       {
         "coin": "STAR",
@@ -197,14 +197,14 @@
       {
         "coin": "USDE",
         "token": 235,
-        "total": "7398.14666089",
+        "total": "7417.93532525",
         "hold": "0.0",
         "entryNtl": "4172.24015226"
       },
       {
         "coin": "USDT0",
         "token": 268,
-        "total": "1143.8994447",
+        "total": "1291.31634968",
         "hold": "0.0",
         "entryNtl": "0.02372366"
       },

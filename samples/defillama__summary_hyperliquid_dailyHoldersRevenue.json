@@ -1,11 +1,11 @@
 {
   "_probe": {
-    "captured_at": "2026-12-23T12:58:31.797621+00:00",
+    "captured_at": "2026-12-24T13:04:41.890529+00:00",
     "url": "https://api.llama.fi/summary/fees/hyperliquid?dataType=dailyHoldersRevenue",
     "method": "GET",
     "request_body": null,
     "http_status": 200,
-    "elapsed_ms": 91
+    "elapsed_ms": 29
   },
   "payload": {
     "id": "parent#hyperliquid",
@@ -30,7 +30,8 @@
       "Hyperliquid HLP",
       "Hyperliquid Perps",
       "Hyperliquid Spot Orderbook",
-      "Hyperliquid Outcomes"
+      "Hyperliquid Outcomes",
+      "Hyperliquid Earn"
     ],
     "childProtocols": [
       {
@@ -177,6 +178,30 @@
           }
         },
         "unknownBreakdownMethodology": null
+      },
+      {
+        "name": "Hyperliquid Earn",
+        "defillamaId": "9180",
+        "displayName": "Hyperliquid Earn",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/hyperliquid-earn.ts",
+        "methodology": {
+          "UserFees": "Interest paid by borrowers",
+          "Fees": "Interest paid by borrowers on HyperCore lending (manual borrows and portfolio margin), as a daily run-rate from the current reserve states: borrowed amount x yearly borrow rate, scaled to one day.",
+          "Revenue": "None. The 10% of borrow interest that Hyperliquid holds back is a buffer for future liquidations and is counted as supply side.",
+          "ProtocolRevenue": "None. The 10% of borrow interest that Hyperliquid holds back is a buffer for future liquidations and is counted as supply side.",
+          "SupplySideRevenue": "Interest earned by suppliers, plus the 10% of borrow interest that Hyperliquid holds back as a buffer for future liquidations. Supplied HYPE and BTC are collateral and earn no interest."
+        },
+        "defaultChartView": null,
+        "breakdownMethodology": {
+          "Fees": {
+            "Borrow Interest": "Borrowed amount x oracle price x yearly borrow rate, scaled to one day and summed over the reserves."
+          },
+          "SupplySideRevenue": {
+            "Borrow Interest To Suppliers": "Supplied amount x oracle price x yearly supply rate, scaled to one day and summed over the reserves.",
+            "Borrow Interest To Liquidation Buffer": "Borrow interest less the interest earned by suppliers: the 10% that Hyperliquid holds back as a buffer for future liquidations."
+          }
+        },
+        "unknownBreakdownMethodology": null
       }
     ],
     "hasLabelBreakdown": true,
@@ -200,13 +225,14 @@
     "unknownBreakdownMethodology": null,
     "slug": "hyperliquid",
     "protocolType": "protocol",
-    "total24h": 3209822,
-    "total48hto24h": 2076453,
-    "total7d": 16740424,
-    "total30d": 88504695,
-    "total1y": 730079004,
-    "annualized1y": 730079004,
-    "totalAllTime": 1564227380,
+    "total24h": 2248357,
+    "total48hto24h": 3209822,
+    "totalLastFullDay": 2248357,
+    "total7d": 16384659,
+    "total30d": 86907367,
+    "total1y": 730855585,
+    "annualized1y": 730855585,
+    "totalAllTime": 1566475737,
     "totalDataChart": [
       [
         1734912000,
@@ -608,15 +634,7 @@
         1743465600,
         1195388
       ],
-      "__truncated__ 530 items omitted",
-      [
-        1789344000,
-        2761040
-      ],
-      [
-        1789430400,
-        3894674
-      ],
+      "__truncated__ 532 items omitted",
       [
         1789516800,
         2814421
@@ -1008,6 +1026,14 @@
       [
         1797897600,
         3209822
+      ],
+      [
+        1797984000,
+        2248357
+      ],
+      [
+        1798070400,
+        0
       ]
     ],
     "totalDataChartBreakdown": [
@@ -1911,27 +1937,7 @@
           }
         }
       ],
-      "__truncated__ 530 items omitted",
-      [
-        1789344000,
-        {
-          "Hyperliquid L1": {
-            "Hyperliquid Perps": 2691995,
-            "Hyperliquid Spot Orderbook": 67635,
-            "Hyperliquid Outcomes": 1410
-          }
-        }
-      ],
-      [
-        1789430400,
-        {
-          "Hyperliquid L1": {
-            "Hyperliquid Perps": 3822561,
-            "Hyperliquid Spot Orderbook": 70068,
-            "Hyperliquid Outcomes": 2045
-          }
-        }
-      ],
+      "__truncated__ 532 items omitted",
       [
         1789516800,
         {
@@ -2911,29 +2917,48 @@
             "Hyperliquid Outcomes": 4773
           }
         }
+      ],
+      [
+        1797984000,
+        {
+          "Hyperliquid L1": {
+            "Hyperliquid Perps": 2197138,
+            "Hyperliquid Spot Orderbook": 44693,
+            "Hyperliquid Outcomes": 6526,
+            "Hyperliquid Earn": 0
+          }
+        }
+      ],
+      [
+        1798070400,
+        {
+          "Hyperliquid L1": {
+            "Hyperliquid Earn": 0
+          }
+        }
       ]
     ],
-    "change_1d": 54.58,
+    "change_1d": -29.95,
     "chainBreakdown": {
       "Hyperliquid L1": {
-        "total24h": 3209822,
-        "total48hto24h": 2076453,
-        "totalLastFullDay": 3209822,
-        "total7d": 16740424,
-        "total14dto7d": 15595553,
-        "total30d": 88504695,
-        "total60dto30d": 84982213,
-        "total1y": 730079004,
-        "total7DaysAgo": 2772830,
-        "total30DaysAgo": 2131080,
-        "totalAllTime": 1564227380,
-        "average1y": 2000216.4493150685,
-        "monthlyAverage1y": 60886588.71715069,
-        "change_1d": 54.58,
-        "change_7d": 15.76,
-        "change_1m": 50.62,
-        "change_7dover7d": 7.34,
-        "change_30dover30d": 4.14
+        "total24h": 2248357,
+        "total48hto24h": 3209822,
+        "totalLastFullDay": 2248357,
+        "total7d": 16384659,
+        "total14dto7d": 14877586,
+        "total30d": 86907367,
+        "total60dto30d": 86677681,
+        "total1y": 730855585,
+        "total7DaysAgo": 2604122,
+        "total30DaysAgo": 3845685,
+        "totalAllTime": 1566475737,
+        "average1y": 2002344.0684931506,
+        "monthlyAverage1y": 60951353.44493151,
+        "change_1d": -29.95,
+        "change_7d": -13.66,
+        "change_1m": -41.54,
+        "change_7dover7d": 10.13,
+        "change_30dover30d": 0.26
       }
     }
   }
