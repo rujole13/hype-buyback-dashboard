@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:56:49.251343+00:00",
+  "generated_at": "2026-12-26T12:16:44.888944+00:00",
   "assistance_fund_address": "0xfefefefefefefefefefefefefefefefefefefefe",
   "probes": [
     {
@@ -13,12 +13,12 @@
       "ok": true,
       "http_status": 200,
       "error": null,
-      "elapsed_ms": 361,
+      "elapsed_ms": 520,
       "sample_file": "samples/hyperliquid__metaAndAssetCtxs.json",
       "findings": [
         "235 perp markets, 235 asset contexts",
-        "HYPE perp: mid=69.8225 dayNtlVlm=265277684.9475799799 openInterest=18910383.2599999979",
-        "24h notional volume across all perps: $5,337,500,213"
+        "HYPE perp: mid=69.113 dayNtlVlm=125708063.6018300056 openInterest=18922278.1600000039",
+        "24h notional volume across all perps: $3,870,439,110"
       ]
     },
     {
@@ -32,7 +32,7 @@
       "ok": true,
       "http_status": 200,
       "error": null,
-      "elapsed_ms": 485,
+      "elapsed_ms": 490,
       "sample_file": "samples/hyperliquid__spotMetaAndAssetCtxs.json",
       "findings": [
         "528 spot tokens",
@@ -51,11 +51,11 @@
       "ok": true,
       "http_status": 200,
       "error": null,
-      "elapsed_ms": 336,
+      "elapsed_ms": 214,
       "sample_file": "samples/hyperliquid__spotClearinghouseState_AF.json",
       "findings": [
         "assistance fund holds 35 spot balances",
-        "  USDC: total=8848.31530637 hold=0.0",
+        "  USDC: total=159.40169417 hold=0.0",
         "  PURR: total=0.62505 hold=0.0",
         "  JEFF: total=0.9597 hold=0.0",
         "  TRUMP: total=12448.3012727 hold=0.0",
@@ -64,7 +64,7 @@
         "  MEOW: total=193600.310907 hold=0.0",
         "  ATEHUN: total=0.01961863 hold=0.0",
         "  PEAR: total=20199.817368 hold=0.0",
-        "  BRIDGE: total=3760575.5210247999 hold=0.0",
+        "  BRIDGE: total=3819789.3725697999 hold=0.0",
         "  NEIRO: total=44835.08891 hold=0.0",
         "  BERA: total=11123.888722 hold=0.0",
         "  WOW: total=57728.41925 hold=0.0",
@@ -72,17 +72,17 @@
         "  STHYPE: total=0.00000002 hold=0.0",
         "  HPL: total=649175.20721001 hold=0.0",
         "  KHYPE: total=0.009909 hold=0.0",
-        "  KNTQ: total=7509901.1592387101 hold=0.0",
+        "  KNTQ: total=7555337.2317112703 hold=0.0",
         "  PIP: total=800.0 hold=0.0",
         "  MUNCH: total=910220.59144 hold=0.0",
-        "  HYPE: total=50547483.0347392336 hold=0.0",
+        "  HYPE: total=50564049.7547392324 hold=0.0",
         "  STAR: total=97843.63812127 hold=0.0",
         "  FARM: total=34.0 hold=0.0",
         "  HYENA: total=0.21014774 hold=0.0",
         "  LIQD: total=0.19234809 hold=0.0",
         "  OTTI: total=528.36711129 hold=0.0",
-        "  USDE: total=7450.07456802 hold=0.0",
-        "  USDT0: total=1391.52248001 hold=0.0",
+        "  USDE: total=7450.31472175 hold=0.0",
+        "  USDT0: total=1440.74534646 hold=0.0",
         "  JOFF: total=4.2 hold=0.0",
         "  HWAVE: total=0.55960982 hold=0.0",
         "  THBILL: total=0.00000043 hold=0.0",
@@ -105,12 +105,12 @@
       "ok": true,
       "http_status": 200,
       "error": null,
-      "elapsed_ms": 230,
+      "elapsed_ms": 925,
       "sample_file": "samples/hyperliquid__userFills_AF.json",
       "findings": [
         "2000 fills (most recent)",
-        "range: 2026-12-19 -> 2026-12-25",
-        "cadence: ~316.9 fills/day over 6.3 days",
+        "range: 2026-12-20 -> 2026-12-26",
+        "cadence: ~356.9 fills/day over 5.6 days",
         "fields per fill: ['closedPnl', 'coin', 'crossed', 'dir', 'fee', 'feeToken', 'hash', 'oid', 'px', 'side', 'startPosition', 'sz', 'tid', 'time', 'twapId']",
         "HYPE buy-side fills: 0"
       ]
@@ -123,19 +123,19 @@
       "request_body": {
         "type": "userFillsByTime",
         "user": "0xfefefefefefefefefefefefefefefefefefefefe",
-        "startTime": 1797598577216,
-        "endTime": 1798203377216,
+        "startTime": 1797682588911,
+        "endTime": 1798287388911,
         "aggregateByTime": true
       },
       "ok": true,
       "http_status": 200,
       "error": null,
-      "elapsed_ms": 684,
+      "elapsed_ms": 935,
       "sample_file": "samples/hyperliquid__userFillsByTime_AF_7d.json",
       "findings": [
         "2000 fills (7d window)",
-        "range: 2026-12-18 -> 2026-12-24",
-        "cadence: ~331.2 fills/day over 6.0 days",
+        "range: 2026-12-19 -> 2026-12-25",
+        "cadence: ~326.7 fills/day over 6.1 days",
         "fields per fill: ['closedPnl', 'coin', 'crossed', 'dir', 'fee', 'feeToken', 'hash', 'oid', 'px', 'side', 'startPosition', 'sz', 'tid', 'time', 'twapId']",
         "HYPE buy-side fills: 0"
       ]
@@ -148,14 +148,14 @@
       "request_body": {
         "type": "userFillsByTime",
         "user": "0xfefefefefefefefefefefefefefefefefefefefe",
-        "startTime": 1795611377216,
-        "endTime": 1798203377216,
+        "startTime": 1795695388911,
+        "endTime": 1798287388911,
         "aggregateByTime": true
       },
       "ok": true,
       "http_status": 200,
       "error": null,
-      "elapsed_ms": 652,
+      "elapsed_ms": 995,
       "sample_file": "samples/hyperliquid__userFillsByTime_AF_30d.json",
       "findings": [
         "2000 fills (30d window)",
@@ -173,14 +173,14 @@
       "request_body": {
         "type": "userFillsByTime",
         "user": "0xfefefefefefefefefefefefefefefefefefefefe",
-        "startTime": 1790427377216,
-        "endTime": 1798203377216,
+        "startTime": 1790511388911,
+        "endTime": 1798287388911,
         "aggregateByTime": true
       },
       "ok": true,
       "http_status": 200,
       "error": null,
-      "elapsed_ms": 611,
+      "elapsed_ms": 952,
       "sample_file": "samples/hyperliquid__userFillsByTime_AF_90d.json",
       "findings": [
         "2000 fills (90d window)",
@@ -198,14 +198,14 @@
       "request_body": {
         "type": "userFillsByTime",
         "user": "0xfefefefefefefefefefefefefefefefefefefefe",
-        "startTime": 1782651377216,
-        "endTime": 1798203377216,
+        "startTime": 1782735388911,
+        "endTime": 1798287388911,
         "aggregateByTime": true
       },
       "ok": true,
       "http_status": 200,
       "error": null,
-      "elapsed_ms": 491,
+      "elapsed_ms": 513,
       "sample_file": "samples/hyperliquid__userFillsByTime_AF_180d.json",
       "findings": [
         "2000 fills (180d window)",
@@ -223,14 +223,14 @@
       "request_body": {
         "type": "userFillsByTime",
         "user": "0xfefefefefefefefefefefefefefefefefefefefe",
-        "startTime": 1766667377216,
-        "endTime": 1798203377216,
+        "startTime": 1766751388911,
+        "endTime": 1798287388911,
         "aggregateByTime": true
       },
       "ok": true,
       "http_status": 200,
       "error": null,
-      "elapsed_ms": 607,
+      "elapsed_ms": 489,
       "sample_file": "samples/hyperliquid__userFillsByTime_AF_365d.json",
       "findings": [
         "2000 fills (365d window)",
@@ -250,17 +250,17 @@
         "req": {
           "coin": "HYPE",
           "interval": "1h",
-          "startTime": 1795611377216,
-          "endTime": 1798203377216
+          "startTime": 1795695388911,
+          "endTime": 1798287388911
         }
       },
       "ok": true,
       "http_status": 200,
       "error": null,
-      "elapsed_ms": 179,
+      "elapsed_ms": 214,
       "sample_file": "samples/hyperliquid__candleSnapshot_HYPE_1h.json",
       "findings": [
-        "721 candles, 2026-11-25 -> 2026-12-25",
+        "721 candles, 2026-11-26 -> 2026-12-26",
         "fields per candle: ['T', 'c', 'h', 'i', 'l', 'n', 'o', 's', 't', 'v']"
       ]
     },
@@ -274,17 +274,17 @@
         "req": {
           "coin": "HYPE",
           "interval": "1d",
-          "startTime": 1766667377216,
-          "endTime": 1798203377216
+          "startTime": 1766751388911,
+          "endTime": 1798287388911
         }
       },
       "ok": true,
       "http_status": 200,
       "error": null,
-      "elapsed_ms": 351,
+      "elapsed_ms": 481,
       "sample_file": "samples/hyperliquid__candleSnapshot_HYPE_1d.json",
       "findings": [
-        "366 candles, 2025-12-25 -> 2026-12-25",
+        "366 candles, 2025-12-26 -> 2026-12-26",
         "fields per candle: ['T', 'c', 'h', 'i', 'l', 'n', 'o', 's', 't', 'v']"
       ]
     },
@@ -297,23 +297,23 @@
       "ok": true,
       "http_status": 200,
       "error": null,
-      "elapsed_ms": 15871,
+      "elapsed_ms": 152,
       "sample_file": "samples/defillama__fees_overview.json",
       "findings": [
-        "3537 protocols in the fees overview",
+        "3542 protocols in the fees overview",
         "12 entries matching 'hyperliquid':",
-        "  slug='hyperliquid-hlp' name='Hyperliquid HLP' category=Derivatives 24h=$16,206 30d=$662,855 allTime=$24,790,657",
-        "  slug='hyperliquid-perps' name='Hyperliquid Perps' category=Derivatives 24h=$2,995,028 30d=$110,507,181 allTime=$1,754,364,680",
-        "  slug='hyperliquid-spot-orderbook' name='Hyperliquid Spot Orderbook' category=Dexs 24h=$93,720 30d=$2,942,750 allTime=$102,462,511",
+        "  slug='hyperliquid-hlp' name='Hyperliquid HLP' category=Derivatives 24h=$13,730 30d=$652,661 allTime=$24,804,387",
+        "  slug='hyperliquid-perps' name='Hyperliquid Perps' category=Derivatives 24h=$2,556,136 30d=$108,937,774 allTime=$1,756,920,816",
+        "  slug='hyperliquid-spot-orderbook' name='Hyperliquid Spot Orderbook' category=Dexs 24h=$91,894 30d=$2,923,385 allTime=$102,554,405",
         "  slug='kinto-hyperliquid' name='Kinto Hyperliquid' category=Interface 24h=$0 30d=$0 allTime=$28,434",
-        "  slug='wallet-v-hyperliquid' name='Wallet V Hyperliquid' category=Interface 24h=$324 30d=$31,819 allTime=$214,339",
-        "  slug='hyperliquid-strategies-hype-staking' name='Hyperliquid Strategies HYPE Staking' category=Staking Pool 24h=$163,798 30d=$4,551,864 allTime=$28,156,214",
-        "  slug='hyperliquid-outcomes' name='Hyperliquid Outcomes' category=Prediction Market 24h=$8,403 30d=$217,166 allTime=$570,958",
+        "  slug='wallet-v-hyperliquid' name='Wallet V Hyperliquid' category=Interface 24h=$633 30d=$30,930 allTime=$214,972",
+        "  slug='hyperliquid-strategies-hype-staking' name='Hyperliquid Strategies HYPE Staking' category=Staking Pool 24h=$162,366 30d=$4,565,689 allTime=$28,318,580",
+        "  slug='hyperliquid-outcomes' name='Hyperliquid Outcomes' category=Prediction Market 24h=$9,156 30d=$217,009 allTime=$580,114",
         "  slug='infinex-hyperliquid-spot' name='Infinex Hyperliquid Spot' category=Interface 24h=$0 30d=$19 allTime=$24",
-        "  slug='hyperliquid-earn' name='Hyperliquid Earn' category=Lending 24h=$54,982 30d=$109,365 allTime=$109,365",
-        "  slug='wagyu-hyperliquid-deployer' name='Wagyu Hyperliquid Deployer' category=Services 24h=$2,571 30d=$53,989 allTime=$482,221",
-        "  slug='sparkling-hyperliquid' name='Sparkling Hyperliquid' category=Interface 24h=$2 30d=$79 allTime=$81",
-        "  slug='hyperliquid-l1' name='Hyperliquid L1' category=Chain 24h=$10,909 30d=$829,617 allTime=$17,692,579"
+        "  slug='hyperliquid-earn' name='Hyperliquid Earn' category=Lending 24h=$54,447 30d=$164,297 allTime=$164,297",
+        "  slug='wagyu-hyperliquid-deployer' name='Wagyu Hyperliquid Deployer' category=Services 24h=$2,342 30d=$54,620 allTime=$484,563",
+        "  slug='sparkling-hyperliquid' name='Sparkling Hyperliquid' category=Interface 24h=$1 30d=$80 allTime=$82",
+        "  slug='hyperliquid-l1' name='Hyperliquid L1' category=Chain 24h=$6,684 30d=$817,410 allTime=$17,699,413"
       ]
     },
     {
@@ -329,11 +329,11 @@
       "sample_file": "samples/defillama__summary_hyperliquid_dailyFees.json",
       "findings": [
         "displayName='Hyperliquid'",
-        "733 daily points",
-        "range: 2024-12-23 -> 2026-12-25",
-        "latest value: $54,982",
-        "total24h=$3,168,924",
-        "totalAllTime=$1,882,298,171",
+        "734 daily points",
+        "range: 2024-12-23 -> 2026-12-26",
+        "latest value: $54,447",
+        "total24h=$2,725,848",
+        "totalAllTime=$1,885,024,019",
         "methodology: None"
       ]
     },
@@ -346,15 +346,15 @@
       "ok": true,
       "http_status": 200,
       "error": null,
-      "elapsed_ms": 41,
+      "elapsed_ms": 49,
       "sample_file": "samples/defillama__summary_hyperliquid_dailyRevenue.json",
       "findings": [
         "displayName='Hyperliquid'",
-        "733 daily points",
-        "range: 2024-12-23 -> 2026-12-25",
+        "734 daily points",
+        "range: 2024-12-23 -> 2026-12-26",
         "latest value: $0",
-        "total24h=$2,256,513",
-        "totalAllTime=$1,568,732,250",
+        "total24h=$2,007,542",
+        "totalAllTime=$1,570,739,792",
         "methodology: None"
       ]
     },
@@ -367,15 +367,15 @@
       "ok": true,
       "http_status": 200,
       "error": null,
-      "elapsed_ms": 940,
+      "elapsed_ms": 45,
       "sample_file": "samples/defillama__summary_hyperliquid_dailyHoldersRevenue.json",
       "findings": [
         "displayName='Hyperliquid'",
-        "733 daily points",
-        "range: 2024-12-23 -> 2026-12-25",
+        "734 daily points",
+        "range: 2024-12-23 -> 2026-12-26",
         "latest value: $0",
-        "total24h=$2,256,513",
-        "totalAllTime=$1,568,732,250",
+        "total24h=$2,007,542",
+        "totalAllTime=$1,570,739,792",
         "methodology: None"
       ]
     },
@@ -388,7 +388,7 @@
       "ok": false,
       "http_status": 400,
       "error": "HTTP 400: Fees for hyperliquid-perp not found, please visit /overview/fees to see available protocols",
-      "elapsed_ms": 749,
+      "elapsed_ms": 552,
       "sample_file": null,
       "findings": []
     },
@@ -401,7 +401,7 @@
       "ok": false,
       "http_status": 400,
       "error": "HTTP 400: Fees for hyperliquid-perp not found, please visit /overview/fees to see available protocols",
-      "elapsed_ms": 211,
+      "elapsed_ms": 1527,
       "sample_file": null,
       "findings": []
     },
@@ -414,7 +414,7 @@
       "ok": false,
       "http_status": 400,
       "error": "HTTP 400: Fees for hyperliquid-perp not found, please visit /overview/fees to see available protocols",
-      "elapsed_ms": 823,
+      "elapsed_ms": 540,
       "sample_file": null,
       "findings": []
     },
@@ -427,7 +427,7 @@
       "ok": false,
       "http_status": 400,
       "error": "HTTP 400: Fees for hyperliquid-spot not found, please visit /overview/fees to see available protocols",
-      "elapsed_ms": 235,
+      "elapsed_ms": 513,
       "sample_file": null,
       "findings": []
     },
@@ -440,7 +440,7 @@
       "ok": false,
       "http_status": 400,
       "error": "HTTP 400: Fees for hyperliquid-spot not found, please visit /overview/fees to see available protocols",
-      "elapsed_ms": 741,
+      "elapsed_ms": 528,
       "sample_file": null,
       "findings": []
     },
@@ -453,7 +453,7 @@
       "ok": false,
       "http_status": 400,
       "error": "HTTP 400: Fees for hyperliquid-spot not found, please visit /overview/fees to see available protocols",
-      "elapsed_ms": 768,
+      "elapsed_ms": 526,
       "sample_file": null,
       "findings": []
     },
@@ -466,7 +466,7 @@
       "ok": true,
       "http_status": 200,
       "error": null,
-      "elapsed_ms": 773,
+      "elapsed_ms": 551,
       "sample_file": "samples/hypurrscan__tokenDetails_HYPE.json",
       "findings": [
         "fields: []"
@@ -481,7 +481,7 @@
       "ok": true,
       "http_status": 200,
       "error": null,
-      "elapsed_ms": 612,
+      "elapsed_ms": 386,
       "sample_file": "samples/hypurrscan__tags_assistance_fund.json",
       "findings": [
         "tags for the AF address: {}"
@@ -490,118 +490,118 @@
     {
       "source": "hypurrscan",
       "name": "holdersAtTime_HYPE_0d",
-      "url": "https://api.hypurrscan.io/holdersAtTimeWithLimit/HYPE/1798203377/50",
+      "url": "https://api.hypurrscan.io/holdersAtTimeWithLimit/HYPE/1798287388/50",
       "method": "GET",
       "request_body": null,
       "ok": true,
       "http_status": 200,
       "error": null,
-      "elapsed_ms": 621,
+      "elapsed_ms": 478,
       "sample_file": "samples/hypurrscan__holdersAtTime_HYPE_0d.json",
       "findings": [
-        "AF not in top 50 holders at 2026-12-25 (or no data this far back)"
+        "AF not in top 50 holders at 2026-12-26 (or no data this far back)"
       ]
     },
     {
       "source": "hypurrscan",
       "name": "holdersAtTime_HYPE_30d",
-      "url": "https://api.hypurrscan.io/holdersAtTimeWithLimit/HYPE/1795611377/50",
+      "url": "https://api.hypurrscan.io/holdersAtTimeWithLimit/HYPE/1795695388/50",
       "method": "GET",
       "request_body": null,
       "ok": true,
       "http_status": 200,
       "error": null,
-      "elapsed_ms": 616,
+      "elapsed_ms": 388,
       "sample_file": "samples/hypurrscan__holdersAtTime_HYPE_30d.json",
       "findings": [
-        "AF not in top 50 holders at 2026-11-25 (or no data this far back)"
+        "AF not in top 50 holders at 2026-11-26 (or no data this far back)"
       ]
     },
     {
       "source": "hypurrscan",
       "name": "holdersAtTime_HYPE_90d",
-      "url": "https://api.hypurrscan.io/holdersAtTimeWithLimit/HYPE/1790427377/50",
+      "url": "https://api.hypurrscan.io/holdersAtTimeWithLimit/HYPE/1790511388/50",
       "method": "GET",
       "request_body": null,
       "ok": true,
       "http_status": 200,
       "error": null,
-      "elapsed_ms": 591,
+      "elapsed_ms": 889,
       "sample_file": "samples/hypurrscan__holdersAtTime_HYPE_90d.json",
       "findings": [
-        "AF not in top 50 holders at 2026-09-26 (or no data this far back)"
+        "AF not in top 50 holders at 2026-09-27 (or no data this far back)"
       ]
     },
     {
       "source": "hypurrscan",
       "name": "holdersAtTime_HYPE_180d",
-      "url": "https://api.hypurrscan.io/holdersAtTimeWithLimit/HYPE/1782651377/50",
+      "url": "https://api.hypurrscan.io/holdersAtTimeWithLimit/HYPE/1782735388/50",
       "method": "GET",
       "request_body": null,
       "ok": true,
       "http_status": 200,
       "error": null,
-      "elapsed_ms": 597,
+      "elapsed_ms": 383,
       "sample_file": "samples/hypurrscan__holdersAtTime_HYPE_180d.json",
       "findings": [
-        "AF not in top 50 holders at 2026-06-28 (or no data this far back)"
+        "AF not in top 50 holders at 2026-06-29 (or no data this far back)"
       ]
     },
     {
       "source": "hypurrscan",
       "name": "holdersAtTime_HYPE_365d",
-      "url": "https://api.hypurrscan.io/holdersAtTimeWithLimit/HYPE/1766667377/50",
+      "url": "https://api.hypurrscan.io/holdersAtTimeWithLimit/HYPE/1766751388/50",
       "method": "GET",
       "request_body": null,
       "ok": true,
       "http_status": 200,
       "error": null,
-      "elapsed_ms": 616,
+      "elapsed_ms": 366,
       "sample_file": "samples/hypurrscan__holdersAtTime_HYPE_365d.json",
       "findings": [
-        "AF not in top 50 holders at 2025-12-25 (or no data this far back)"
+        "AF not in top 50 holders at 2025-12-26 (or no data this far back)"
       ]
     },
     {
       "source": "hypurrscan",
       "name": "holdersAtTime_HYPE_540d",
-      "url": "https://api.hypurrscan.io/holdersAtTimeWithLimit/HYPE/1751547377/50",
+      "url": "https://api.hypurrscan.io/holdersAtTimeWithLimit/HYPE/1751631388/50",
       "method": "GET",
       "request_body": null,
       "ok": true,
       "http_status": 200,
       "error": null,
-      "elapsed_ms": 703,
+      "elapsed_ms": 476,
       "sample_file": "samples/hypurrscan__holdersAtTime_HYPE_540d.json",
       "findings": [
-        "AF not in top 50 holders at 2025-07-03 (or no data this far back)"
+        "AF not in top 50 holders at 2025-07-04 (or no data this far back)"
       ]
     },
     {
       "source": "hypurrscan",
       "name": "holdersAtTime_HYPE_730d",
-      "url": "https://api.hypurrscan.io/holdersAtTimeWithLimit/HYPE/1735131377/50",
+      "url": "https://api.hypurrscan.io/holdersAtTimeWithLimit/HYPE/1735215388/50",
       "method": "GET",
       "request_body": null,
       "ok": true,
       "http_status": 200,
       "error": null,
-      "elapsed_ms": 677,
+      "elapsed_ms": 428,
       "sample_file": "samples/hypurrscan__holdersAtTime_HYPE_730d.json",
       "findings": [
-        "AF not in top 50 holders at 2024-12-25 (or no data this far back)"
+        "AF not in top 50 holders at 2024-12-26 (or no data this far back)"
       ]
     },
     {
       "source": "hypurrscan",
       "name": "transfers_recent_3d",
-      "url": "https://api.hypurrscan.io/transfers/1797944177/1798203377",
+      "url": "https://api.hypurrscan.io/transfers/1798028188/1798287388",
       "method": "GET",
       "request_body": null,
       "ok": false,
       "http_status": 401,
       "error": "HTTP 401: {\"type\": \"about:blank\", \"title\": \"Unauthorized\", \"detail\": \"No authorization token provided\", \"status\": 401}",
-      "elapsed_ms": 600,
+      "elapsed_ms": 363,
       "sample_file": null,
       "findings": []
     }
