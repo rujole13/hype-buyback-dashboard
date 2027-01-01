@@ -1,6 +1,6 @@
 {
   "_probe": {
-    "captured_at": "2026-12-31T13:46:36.274583+00:00",
+    "captured_at": "2027-01-01T14:21:10.167563+00:00",
     "url": "https://api.hyperliquid.xyz/info",
     "method": "POST",
     "request_body": {
@@ -8,15 +8,15 @@
       "user": "0xfefefefefefefefefefefefefefefefefefefefe"
     },
     "http_status": 200,
-    "elapsed_ms": 141
+    "elapsed_ms": 185
   },
   "payload": {
     "balances": [
       {
         "coin": "USDC",
         "token": 0,
-        "total": "8821.50503907",
-        "hold": "0.0",
+        "total": "9701035.5033138692",
+        "hold": "9999.8496",
         "entryNtl": "0.0"
       },
       {
@@ -78,9 +78,9 @@
       {
         "coin": "BRIDGE",
         "token": 73,
-        "total": "3922886.7061057999",
+        "total": "3981961.6426521",
         "hold": "0.0",
-        "entryNtl": "330096.3401743"
+        "entryNtl": "337119.29825617"
       },
       {
         "coin": "NEIRO",
@@ -134,9 +134,9 @@
       {
         "coin": "KNTQ",
         "token": 124,
-        "total": "7707395.7561932104",
+        "total": "7755978.92415547",
         "hold": "0.0",
-        "entryNtl": "1673356.9919295399"
+        "entryNtl": "1681823.3485000201"
       },
       {
         "coin": "PIP",
@@ -155,9 +155,9 @@
       {
         "coin": "HYPE",
         "token": 150,
-        "total": "50664208.0447392315",
+        "total": "50741234.7047392279",
         "hold": "0.0",
-        "entryNtl": "1549916520.9452393055"
+        "entryNtl": "1555333359.6278893948"
       },
       {
         "coin": "STAR",
@@ -197,14 +197,21 @@
       {
         "coin": "USDE",
         "token": 235,
-        "total": "7496.87671986",
+        "total": "7496.8880452",
         "hold": "0.0",
         "entryNtl": "4172.24015226"
       },
       {
+        "coin": "TREND",
+        "token": 257,
+        "total": "0.0072452",
+        "hold": "0.0",
+        "entryNtl": "0.0050725"
+      },
+      {
         "coin": "USDT0",
         "token": 268,
-        "total": "1888.86721143",
+        "total": "2001.71166357",
         "hold": "0.0",
         "entryNtl": "0.02372366"
       },
@@ -246,9 +253,9 @@
       {
         "coin": "MAX",
         "token": 734,
-        "total": "0.121088",
+        "total": "2417157.0663879998",
         "hold": "0.0",
-        "entryNtl": "0.00000003"
+        "entryNtl": "0.24171572"
       },
       {
         "coin": "UANSEM",
