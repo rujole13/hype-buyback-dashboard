@@ -1,11 +1,11 @@
 {
   "_probe": {
-    "captured_at": "2027-01-01T14:21:17.918024+00:00",
+    "captured_at": "2027-01-02T12:54:06.783942+00:00",
     "url": "https://api.llama.fi/summary/fees/hyperliquid?dataType=dailyHoldersRevenue",
     "method": "GET",
     "request_body": null,
     "http_status": 200,
-    "elapsed_ms": 38
+    "elapsed_ms": 48
   },
   "payload": {
     "id": "parent#hyperliquid",
@@ -225,14 +225,14 @@
     "unknownBreakdownMethodology": null,
     "slug": "hyperliquid",
     "protocolType": "protocol",
-    "total24h": 2842018,
-    "total48hto24h": 2340999,
-    "totalLastFullDay": 2842018,
-    "total7d": 14103974,
-    "total30d": 83438999,
-    "total1y": 739099144,
-    "annualized1y": 739099144,
-    "totalAllTime": 1582836224,
+    "total24h": 2067264,
+    "total48hto24h": 2842018,
+    "totalLastFullDay": 2067264,
+    "total7d": 14163696,
+    "total30d": 83436754,
+    "total1y": 740415948,
+    "annualized1y": 740415948,
+    "totalAllTime": 1584903488,
     "totalDataChart": [
       [
         1734912000,
@@ -634,11 +634,7 @@
         1743465600,
         1195388
       ],
-      "__truncated__ 540 items omitted",
-      [
-        1790208000,
-        3468651
-      ],
+      "__truncated__ 541 items omitted",
       [
         1790294400,
         2950534
@@ -1033,6 +1029,10 @@
       ],
       [
         1798761600,
+        2067264
+      ],
+      [
+        1798848000,
         0
       ]
     ],
@@ -1937,24 +1937,15 @@
           }
         }
       ],
-      "__truncated__ 540 items omitted",
-      [
-        1790208000,
-        {
-          "Hyperliquid L1": {
-            "Hyperliquid Perps": 3381990,
-            "Hyperliquid Spot Orderbook": 84506,
-            "Hyperliquid Outcomes": 2155
-          }
-        }
-      ],
+      "__truncated__ 541 items omitted",
       [
         1790294400,
         {
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2891718,
             "Hyperliquid Spot Orderbook": 56914,
-            "Hyperliquid Outcomes": 1902
+            "Hyperliquid Outcomes": 1902,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -1964,7 +1955,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 1577789,
             "Hyperliquid Spot Orderbook": 26625,
-            "Hyperliquid Outcomes": 1397
+            "Hyperliquid Outcomes": 1397,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -1974,7 +1966,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 1924053,
             "Hyperliquid Spot Orderbook": 39387,
-            "Hyperliquid Outcomes": 2299
+            "Hyperliquid Outcomes": 2299,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -1984,7 +1977,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 3275217,
             "Hyperliquid Spot Orderbook": 96838,
-            "Hyperliquid Outcomes": 2131
+            "Hyperliquid Outcomes": 2131,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -1994,7 +1988,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2806905,
             "Hyperliquid Spot Orderbook": 73620,
-            "Hyperliquid Outcomes": 1705
+            "Hyperliquid Outcomes": 1705,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2004,7 +1999,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2902603,
             "Hyperliquid Spot Orderbook": 77260,
-            "Hyperliquid Outcomes": 1421
+            "Hyperliquid Outcomes": 1421,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2014,7 +2010,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2480266,
             "Hyperliquid Spot Orderbook": 72926,
-            "Hyperliquid Outcomes": 1968
+            "Hyperliquid Outcomes": 1968,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2024,7 +2021,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 3287273,
             "Hyperliquid Spot Orderbook": 67337,
-            "Hyperliquid Outcomes": 871
+            "Hyperliquid Outcomes": 871,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2034,7 +2032,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 1262222,
             "Hyperliquid Spot Orderbook": 30382,
-            "Hyperliquid Outcomes": 785
+            "Hyperliquid Outcomes": 785,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2044,7 +2043,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 1536888,
             "Hyperliquid Spot Orderbook": 32886,
-            "Hyperliquid Outcomes": 1232
+            "Hyperliquid Outcomes": 1232,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2054,7 +2054,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2548697,
             "Hyperliquid Spot Orderbook": 53534,
-            "Hyperliquid Outcomes": 1251
+            "Hyperliquid Outcomes": 1251,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2064,7 +2065,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2021571,
             "Hyperliquid Spot Orderbook": 48327,
-            "Hyperliquid Outcomes": 1008
+            "Hyperliquid Outcomes": 1008,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2074,7 +2076,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2965286,
             "Hyperliquid Spot Orderbook": 63977,
-            "Hyperliquid Outcomes": 621
+            "Hyperliquid Outcomes": 621,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2084,7 +2087,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 3912778,
             "Hyperliquid Spot Orderbook": 96079,
-            "Hyperliquid Outcomes": 549
+            "Hyperliquid Outcomes": 549,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2094,7 +2098,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 1985703,
             "Hyperliquid Spot Orderbook": 52253,
-            "Hyperliquid Outcomes": 775
+            "Hyperliquid Outcomes": 775,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2104,7 +2109,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 1492132,
             "Hyperliquid Spot Orderbook": 31162,
-            "Hyperliquid Outcomes": 3727
+            "Hyperliquid Outcomes": 3727,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2114,7 +2120,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 1810044,
             "Hyperliquid Spot Orderbook": 51340,
-            "Hyperliquid Outcomes": 4631
+            "Hyperliquid Outcomes": 4631,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2124,7 +2131,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2712940,
             "Hyperliquid Spot Orderbook": 117254,
-            "Hyperliquid Outcomes": 3519
+            "Hyperliquid Outcomes": 3519,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2134,7 +2142,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2659932,
             "Hyperliquid Spot Orderbook": 71565,
-            "Hyperliquid Outcomes": 3089
+            "Hyperliquid Outcomes": 3089,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2144,7 +2153,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2739229,
             "Hyperliquid Spot Orderbook": 101234,
-            "Hyperliquid Outcomes": 2533
+            "Hyperliquid Outcomes": 2533,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2154,7 +2164,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 3663933,
             "Hyperliquid Spot Orderbook": 95273,
-            "Hyperliquid Outcomes": 2147
+            "Hyperliquid Outcomes": 2147,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2164,7 +2175,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2507262,
             "Hyperliquid Spot Orderbook": 84499,
-            "Hyperliquid Outcomes": 2381
+            "Hyperliquid Outcomes": 2381,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2174,7 +2186,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 1392944,
             "Hyperliquid Spot Orderbook": 32640,
-            "Hyperliquid Outcomes": 3054
+            "Hyperliquid Outcomes": 3054,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2184,7 +2197,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2014179,
             "Hyperliquid Spot Orderbook": 149747,
-            "Hyperliquid Outcomes": 3332
+            "Hyperliquid Outcomes": 3332,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2194,7 +2208,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2019076,
             "Hyperliquid Spot Orderbook": 39218,
-            "Hyperliquid Outcomes": 2831
+            "Hyperliquid Outcomes": 2831,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2204,7 +2219,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2475179,
             "Hyperliquid Spot Orderbook": 97417,
-            "Hyperliquid Outcomes": 3742
+            "Hyperliquid Outcomes": 3742,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2214,7 +2230,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2373938,
             "Hyperliquid Spot Orderbook": 77080,
-            "Hyperliquid Outcomes": 3569
+            "Hyperliquid Outcomes": 3569,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2224,7 +2241,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2863503,
             "Hyperliquid Spot Orderbook": 94138,
-            "Hyperliquid Outcomes": 3171
+            "Hyperliquid Outcomes": 3171,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2234,7 +2252,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2051223,
             "Hyperliquid Spot Orderbook": 43162,
-            "Hyperliquid Outcomes": 3337
+            "Hyperliquid Outcomes": 3337,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2244,7 +2263,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2101803,
             "Hyperliquid Spot Orderbook": 44879,
-            "Hyperliquid Outcomes": 3535
+            "Hyperliquid Outcomes": 3535,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2254,7 +2274,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 1503703,
             "Hyperliquid Spot Orderbook": 18967,
-            "Hyperliquid Outcomes": 2924
+            "Hyperliquid Outcomes": 2924,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2264,7 +2285,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2180349,
             "Hyperliquid Spot Orderbook": 48794,
-            "Hyperliquid Outcomes": 3770
+            "Hyperliquid Outcomes": 3770,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2274,7 +2296,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 1832547,
             "Hyperliquid Spot Orderbook": 36533,
-            "Hyperliquid Outcomes": 3957
+            "Hyperliquid Outcomes": 3957,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2284,7 +2307,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2143173,
             "Hyperliquid Spot Orderbook": 81721,
-            "Hyperliquid Outcomes": 4246
+            "Hyperliquid Outcomes": 4246,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2294,7 +2318,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 5152661,
             "Hyperliquid Spot Orderbook": 206024,
-            "Hyperliquid Outcomes": 4969
+            "Hyperliquid Outcomes": 4969,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2304,7 +2329,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 3998065,
             "Hyperliquid Spot Orderbook": 113227,
-            "Hyperliquid Outcomes": 6224
+            "Hyperliquid Outcomes": 6224,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2314,7 +2340,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 1303385,
             "Hyperliquid Spot Orderbook": 45893,
-            "Hyperliquid Outcomes": 6816
+            "Hyperliquid Outcomes": 6816,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2324,7 +2351,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 1291438,
             "Hyperliquid Spot Orderbook": 26972,
-            "Hyperliquid Outcomes": 7795
+            "Hyperliquid Outcomes": 7795,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2334,7 +2362,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2553014,
             "Hyperliquid Spot Orderbook": 70642,
-            "Hyperliquid Outcomes": 6209
+            "Hyperliquid Outcomes": 6209,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2344,7 +2373,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2225117,
             "Hyperliquid Spot Orderbook": 59259,
-            "Hyperliquid Outcomes": 6323
+            "Hyperliquid Outcomes": 6323,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2354,7 +2384,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 4204509,
             "Hyperliquid Spot Orderbook": 89738,
-            "Hyperliquid Outcomes": 5769
+            "Hyperliquid Outcomes": 5769,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2364,7 +2395,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 4134339,
             "Hyperliquid Spot Orderbook": 92781,
-            "Hyperliquid Outcomes": 6298
+            "Hyperliquid Outcomes": 6298,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2374,7 +2406,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2458043,
             "Hyperliquid Spot Orderbook": 52415,
-            "Hyperliquid Outcomes": 5802
+            "Hyperliquid Outcomes": 5802,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2384,7 +2417,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 1085570,
             "Hyperliquid Spot Orderbook": 70171,
-            "Hyperliquid Outcomes": 6591
+            "Hyperliquid Outcomes": 6591,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2394,7 +2428,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2017503,
             "Hyperliquid Spot Orderbook": 90696,
-            "Hyperliquid Outcomes": 8209
+            "Hyperliquid Outcomes": 8209,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2404,7 +2439,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2891279,
             "Hyperliquid Spot Orderbook": 68555,
-            "Hyperliquid Outcomes": 7952
+            "Hyperliquid Outcomes": 7952,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2414,7 +2450,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 3020510,
             "Hyperliquid Spot Orderbook": 110683,
-            "Hyperliquid Outcomes": 5589
+            "Hyperliquid Outcomes": 5589,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2424,7 +2461,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2347323,
             "Hyperliquid Spot Orderbook": 87322,
-            "Hyperliquid Outcomes": 6685
+            "Hyperliquid Outcomes": 6685,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2434,7 +2472,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2763873,
             "Hyperliquid Spot Orderbook": 51075,
-            "Hyperliquid Outcomes": 8012
+            "Hyperliquid Outcomes": 8012,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2444,7 +2483,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 3617686,
             "Hyperliquid Spot Orderbook": 72250,
-            "Hyperliquid Outcomes": 7918
+            "Hyperliquid Outcomes": 7918,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2454,7 +2494,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 4118080,
             "Hyperliquid Spot Orderbook": 161524,
-            "Hyperliquid Outcomes": 13629
+            "Hyperliquid Outcomes": 13629,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2464,7 +2505,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 3177702,
             "Hyperliquid Spot Orderbook": 107535,
-            "Hyperliquid Outcomes": 8067
+            "Hyperliquid Outcomes": 8067,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2474,7 +2516,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2690455,
             "Hyperliquid Spot Orderbook": 92700,
-            "Hyperliquid Outcomes": 5506
+            "Hyperliquid Outcomes": 5506,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2484,7 +2527,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2686839,
             "Hyperliquid Spot Orderbook": 46629,
-            "Hyperliquid Outcomes": 8413
+            "Hyperliquid Outcomes": 8413,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2494,7 +2538,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2455901,
             "Hyperliquid Spot Orderbook": 76230,
-            "Hyperliquid Outcomes": 6148
+            "Hyperliquid Outcomes": 6148,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2504,7 +2549,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 3073549,
             "Hyperliquid Spot Orderbook": 84233,
-            "Hyperliquid Outcomes": 6850
+            "Hyperliquid Outcomes": 6850,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2514,7 +2560,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 4180334,
             "Hyperliquid Spot Orderbook": 130798,
-            "Hyperliquid Outcomes": 7743
+            "Hyperliquid Outcomes": 7743,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2524,7 +2571,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 3126960,
             "Hyperliquid Spot Orderbook": 88372,
-            "Hyperliquid Outcomes": 6856
+            "Hyperliquid Outcomes": 6856,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2534,7 +2582,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2058280,
             "Hyperliquid Spot Orderbook": 65687,
-            "Hyperliquid Outcomes": 7113
+            "Hyperliquid Outcomes": 7113,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2544,7 +2593,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 3765967,
             "Hyperliquid Spot Orderbook": 74154,
-            "Hyperliquid Outcomes": 5564
+            "Hyperliquid Outcomes": 5564,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2554,7 +2604,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2498305,
             "Hyperliquid Spot Orderbook": 47795,
-            "Hyperliquid Outcomes": 6040
+            "Hyperliquid Outcomes": 6040,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2564,7 +2615,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 3072148,
             "Hyperliquid Spot Orderbook": 90916,
-            "Hyperliquid Outcomes": 8271
+            "Hyperliquid Outcomes": 8271,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2574,7 +2626,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 1795039,
             "Hyperliquid Spot Orderbook": 34491,
-            "Hyperliquid Outcomes": 9023
+            "Hyperliquid Outcomes": 9023,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2584,7 +2637,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2618455,
             "Hyperliquid Spot Orderbook": 81413,
-            "Hyperliquid Outcomes": 8322
+            "Hyperliquid Outcomes": 8322,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2594,7 +2648,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 1239757,
             "Hyperliquid Spot Orderbook": 81066,
-            "Hyperliquid Outcomes": 9546
+            "Hyperliquid Outcomes": 9546,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2604,7 +2659,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2342172,
             "Hyperliquid Spot Orderbook": 27065,
-            "Hyperliquid Outcomes": 8391
+            "Hyperliquid Outcomes": 8391,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2614,7 +2670,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2849802,
             "Hyperliquid Spot Orderbook": 48540,
-            "Hyperliquid Outcomes": 6077
+            "Hyperliquid Outcomes": 6077,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2624,7 +2681,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2880704,
             "Hyperliquid Spot Orderbook": 57899,
-            "Hyperliquid Outcomes": 7618
+            "Hyperliquid Outcomes": 7618,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2634,7 +2692,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 1993948,
             "Hyperliquid Spot Orderbook": 67849,
-            "Hyperliquid Outcomes": 7712
+            "Hyperliquid Outcomes": 7712,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2644,7 +2703,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 8947547,
             "Hyperliquid Spot Orderbook": 257622,
-            "Hyperliquid Outcomes": 6480
+            "Hyperliquid Outcomes": 6480,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2654,7 +2714,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 7183212,
             "Hyperliquid Spot Orderbook": 200015,
-            "Hyperliquid Outcomes": 5919
+            "Hyperliquid Outcomes": 5919,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2664,7 +2725,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 5404611,
             "Hyperliquid Spot Orderbook": 175474,
-            "Hyperliquid Outcomes": 6600
+            "Hyperliquid Outcomes": 6600,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2674,7 +2736,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2562495,
             "Hyperliquid Spot Orderbook": 96307,
-            "Hyperliquid Outcomes": 6951
+            "Hyperliquid Outcomes": 6951,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2684,7 +2747,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 3288359,
             "Hyperliquid Spot Orderbook": 105738,
-            "Hyperliquid Outcomes": 4986
+            "Hyperliquid Outcomes": 4986,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2694,7 +2758,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2134591,
             "Hyperliquid Spot Orderbook": 31553,
-            "Hyperliquid Outcomes": 6209
+            "Hyperliquid Outcomes": 6209,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2704,7 +2769,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 3243925,
             "Hyperliquid Spot Orderbook": 72123,
-            "Hyperliquid Outcomes": 6041
+            "Hyperliquid Outcomes": 6041,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2714,7 +2780,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2306357,
             "Hyperliquid Spot Orderbook": 41063,
-            "Hyperliquid Outcomes": 7302
+            "Hyperliquid Outcomes": 7302,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2724,7 +2791,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2064884,
             "Hyperliquid Spot Orderbook": 40467,
-            "Hyperliquid Outcomes": 5541
+            "Hyperliquid Outcomes": 5541,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2734,7 +2802,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 1177769,
             "Hyperliquid Spot Orderbook": 20384,
-            "Hyperliquid Outcomes": 6126
+            "Hyperliquid Outcomes": 6126,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2744,7 +2813,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 1382344,
             "Hyperliquid Spot Orderbook": 20681,
-            "Hyperliquid Outcomes": 5904
+            "Hyperliquid Outcomes": 5904,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2754,7 +2824,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2384698,
             "Hyperliquid Spot Orderbook": 32591,
-            "Hyperliquid Outcomes": 4523
+            "Hyperliquid Outcomes": 4523,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2764,7 +2835,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2712380,
             "Hyperliquid Spot Orderbook": 56329,
-            "Hyperliquid Outcomes": 4121
+            "Hyperliquid Outcomes": 4121,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2774,7 +2846,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2553336,
             "Hyperliquid Spot Orderbook": 45742,
-            "Hyperliquid Outcomes": 5044
+            "Hyperliquid Outcomes": 5044,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2784,7 +2857,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2777321,
             "Hyperliquid Spot Orderbook": 50619,
-            "Hyperliquid Outcomes": 5163
+            "Hyperliquid Outcomes": 5163,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2794,7 +2868,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2422401,
             "Hyperliquid Spot Orderbook": 29847,
-            "Hyperliquid Outcomes": 6249
+            "Hyperliquid Outcomes": 6249,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2804,7 +2879,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 1737305,
             "Hyperliquid Spot Orderbook": 32001,
-            "Hyperliquid Outcomes": 6395
+            "Hyperliquid Outcomes": 6395,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2814,7 +2890,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 1748101,
             "Hyperliquid Spot Orderbook": 29103,
-            "Hyperliquid Outcomes": 5522
+            "Hyperliquid Outcomes": 5522,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2824,7 +2901,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 2038641,
             "Hyperliquid Spot Orderbook": 32998,
-            "Hyperliquid Outcomes": 4814
+            "Hyperliquid Outcomes": 4814,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2834,7 +2912,8 @@
           "Hyperliquid L1": {
             "Hyperliquid Perps": 3149363,
             "Hyperliquid Spot Orderbook": 55686,
-            "Hyperliquid Outcomes": 4773
+            "Hyperliquid Outcomes": 4773,
+            "Hyperliquid Earn": 0
           }
         }
       ],
@@ -2941,32 +3020,43 @@
         1798761600,
         {
           "Hyperliquid L1": {
+            "Hyperliquid Perps": 2016930,
+            "Hyperliquid Spot Orderbook": 45539,
+            "Hyperliquid Outcomes": 4795,
+            "Hyperliquid Earn": 0
+          }
+        }
+      ],
+      [
+        1798848000,
+        {
+          "Hyperliquid L1": {
             "Hyperliquid Earn": 0
           }
         }
       ]
     ],
-    "change_1d": 21.4,
+    "change_1d": -27.26,
     "chainBreakdown": {
       "Hyperliquid L1": {
-        "total24h": 2842018,
-        "total48hto24h": 2340999,
-        "totalLastFullDay": 2842018,
-        "total7d": 14103974,
-        "total14dto7d": 15808069,
-        "total30d": 83438999,
-        "total60dto30d": 86482383,
-        "total1y": 739099144,
-        "total7DaysAgo": 2256513,
-        "total30DaysAgo": 2946221,
-        "totalAllTime": 1582836224,
-        "average1y": 2024929.1616438357,
-        "monthlyAverage1y": 61638843.68043836,
-        "change_1d": 21.4,
-        "change_7d": 25.95,
-        "change_1m": -3.54,
-        "change_7dover7d": -10.78,
-        "change_30dover30d": -3.52
+        "total24h": 2067264,
+        "total48hto24h": 2842018,
+        "totalLastFullDay": 2067264,
+        "total7d": 14163696,
+        "total14dto7d": 15357114,
+        "total30d": 83436754,
+        "total60dto30d": 85922027,
+        "total1y": 740415948,
+        "total7DaysAgo": 2007542,
+        "total30DaysAgo": 2069509,
+        "totalAllTime": 1584903488,
+        "average1y": 2028536.8438356165,
+        "monthlyAverage1y": 61748661.52635617,
+        "change_1d": -27.26,
+        "change_7d": 2.97,
+        "change_1m": -0.11,
+        "change_7dover7d": -7.77,
+        "change_30dover30d": -2.89
       }
     }
   }
